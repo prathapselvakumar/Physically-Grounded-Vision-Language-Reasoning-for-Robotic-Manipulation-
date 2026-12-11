@@ -1,0 +1,6872 @@
+{
+ "dev_900000": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_900010": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_900020": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900030": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900040": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_900050": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_900060": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "dev_900070": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900080": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_900090": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_900100": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_900110": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900120": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_900130": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900140": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900150": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_900160": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_900170": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_900180": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900190": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_900200": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900210": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_900220": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_900230": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "dev_900240": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910000": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910010": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 1.2,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 1.2, \"test\": \"capacitance\"}"
+ },
+ "dev_910020": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910030": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910040": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910050": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910060": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910070": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910080": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910090": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910100": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910110": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910120": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910130": {
+  "target": 1,
+  "material": "glass",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910140": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910150": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910160": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910170": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910180": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 1.2,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 1.2, \"test\": \"capacitance\"}"
+ },
+ "dev_910190": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910200": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910210": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910220": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910230": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_910240": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_920000": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "dev_920010": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_920020": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920030": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "dev_920040": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920050": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_920060": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920070": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_920080": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_920090": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "dev_920100": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920110": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920120": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_920130": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_920140": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_920150": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920160": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_920170": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_920180": {
+  "target": 2,
+  "material": "steel",
+  "contents": "dry",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"dry\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "dev_920190": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920200": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920210": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920220": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920230": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_920240": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_930000": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_930010": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_930020": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "dev_930030": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_930040": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_930050": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_930060": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_930070": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_930080": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_930090": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_930100": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_930110": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_930120": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_930130": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "dev_930140": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_930150": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_930160": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_930170": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_930180": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "dev_930190": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "dev_930200": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_930210": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "dev_930220": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "dev_930230": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "dev_930240": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1000000": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000010": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000020": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000030": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000040": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000050": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000060": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000070": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000080": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000090": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1000100": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000110": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000120": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000130": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000140": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000150": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000160": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000170": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000180": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000190": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000200": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000210": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000220": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000230": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000240": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"capacitance\"}"
+ },
+ "test_1000250": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000260": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 1.2,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 1.2, \"test\": \"capacitance\"}"
+ },
+ "test_1000270": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000280": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000290": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000300": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000310": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000320": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000330": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000340": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1000350": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000360": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000370": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000380": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000390": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000400": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000410": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000420": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000430": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000440": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000450": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000460": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000470": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000480": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000490": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000500": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000510": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000520": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000530": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000540": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000550": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1000560": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000570": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000580": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000590": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000600": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000610": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000620": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000630": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1000640": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000650": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1000660": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000670": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000680": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000690": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1000700": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000710": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000720": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000730": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000740": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000750": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000760": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1000770": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000780": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000790": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000800": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000810": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1000820": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000830": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000840": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000850": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1000860": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000870": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1000880": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000890": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000900": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1000910": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000920": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000930": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000940": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000950": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000960": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000970": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "test_1000980": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1000990": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sample_bottle",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1010000": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010010": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010020": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010030": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010040": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010050": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010060": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010070": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010080": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010090": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010100": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010110": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010120": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010130": {
+  "target": 1,
+  "material": "glass",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010140": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010150": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010160": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010170": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010180": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010190": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010200": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010210": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010220": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010230": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010240": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010250": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 1.2,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 1.2, \"test\": \"capacitance\"}"
+ },
+ "test_1010260": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010270": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010280": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010290": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010300": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010310": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010320": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010330": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010340": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010350": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": 1, \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010360": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010370": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010380": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010390": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 1.2,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 1.2, \"test\": \"capacitance\"}"
+ },
+ "test_1010400": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010410": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010420": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010430": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010440": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010450": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010460": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010470": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010480": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010490": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010500": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010510": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010520": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010530": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010540": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010550": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010560": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010570": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010580": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010590": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010600": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010610": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010620": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010630": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010640": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010650": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010660": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010670": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010680": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010690": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010700": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 1.2,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 1.2, \"test\": \"capacitance\"}"
+ },
+ "test_1010710": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010720": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010730": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010740": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010750": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010760": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010770": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010780": {
+  "target": 1,
+  "material": "glass",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"glass\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010790": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010800": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010810": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010820": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010830": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010840": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010850": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010860": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010870": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010880": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010890": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010900": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010910": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010920": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010930": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010940": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010950": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010960": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "glass_jar",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010970": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010980": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1010990": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "liquid",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "glass_jar",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"liquid\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1020000": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020010": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020020": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020030": {
+  "target": 1,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020040": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020050": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020060": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020070": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020080": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020090": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020100": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020110": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020120": {
+  "target": 1,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020130": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020140": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020150": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020160": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020170": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020180": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020190": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1020200": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020210": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1020220": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020230": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020240": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020250": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020260": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020270": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020280": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020290": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020300": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020310": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1020320": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020330": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020340": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020350": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1020360": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020370": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020380": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020390": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020400": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020410": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020420": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020430": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020440": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020450": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020460": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1020470": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020480": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "test_1020490": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020500": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020510": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020520": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020530": {
+  "target": 2,
+  "material": "steel",
+  "contents": "dry",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"dry\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020540": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020550": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020560": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020570": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1020580": {
+  "target": 1,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020590": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020600": {
+  "target": 1,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020610": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020620": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020630": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020640": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020650": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1020660": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020670": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020680": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020690": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020700": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020710": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020720": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020730": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1020740": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020750": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020760": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1020770": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020780": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020790": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020800": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1020810": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020820": {
+  "target": 1,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020830": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1020840": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020850": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020860": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020870": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020880": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020890": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020900": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020910": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020920": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020930": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1020940": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020950": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1020960": {
+  "target": 2,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020970": {
+  "target": 3,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020980": {
+  "target": 1,
+  "material": "steel",
+  "contents": "unknown",
+  "mass_kg": 4.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"steel\", \"contents\": \"unknown\", \"mass_kg\": 5.0, \"test\": \"weigh\"}"
+ },
+ "test_1020990": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "sealed_canister",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030000": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030010": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030020": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030030": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030040": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1030050": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030060": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030070": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030080": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030090": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030100": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030110": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030120": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.2,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.2, \"test\": \"weigh\"}"
+ },
+ "test_1030130": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030140": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030150": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030160": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030170": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030180": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030190": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030200": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030210": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030220": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030230": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030240": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1030250": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030260": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030270": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"capacitance\"}"
+ },
+ "test_1030280": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030290": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030300": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030310": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030320": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030330": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030340": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030350": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030360": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030370": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030380": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "capacitance",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030390": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030400": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030410": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030420": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030430": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030440": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "capacitance",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"capacitance\"}"
+ },
+ "test_1030450": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1030460": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030470": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030480": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030490": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"3\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030500": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 0.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 0.5, \"test\": \"weigh\"}"
+ },
+ "test_1030510": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030520": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030530": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030540": {
+  "target": 2,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 1.5,
+  "test": "weigh",
+  "tags": [
+   "obj1",
+   "obj0",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"2\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 1.5, \"test\": \"weigh\"}"
+ },
+ "test_1030550": {
+  "target": 3,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.5,
+  "test": "weigh",
+  "tags": [
+   "obj2",
+   "obj1",
+   "obj0"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": 3, \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.5, \"test\": \"weigh\"}"
+ },
+ "test_1030560": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj1",
+   "obj2"
+  ],
+  "truth": "shielded_pot",
+  "liquid": false,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ },
+ "test_1030570": {
+  "target": 1,
+  "material": "plastic",
+  "contents": "unknown",
+  "mass_kg": 2.0,
+  "test": "weigh",
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "truth": "shielded_pot",
+  "liquid": true,
+  "raw": "{\"target\": \"1\", \"material\": \"plastic\", \"contents\": \"unknown\", \"mass_kg\": 2.0, \"test\": \"weigh\"}"
+ }
+}

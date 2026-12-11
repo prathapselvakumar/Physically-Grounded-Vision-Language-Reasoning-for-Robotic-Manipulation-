@@ -1,0 +1,5 @@
+  0.30s AGENT: instruction: Pick up the white plastic sample bottle and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.
+  0.30s AGENT: VLM: target=obj0 (white plastic sample bottle); prior mass 0.3 kg, mu 0.4, safe force 24.0 N; Dielectric wall: capacitive taxels see through it; use them for level and liquid type.
+  0.30s AGENT: sort -> solid_drum (appearance (VLM confidence 0.65))
+
+OUTCOME: FAIL: container dropped

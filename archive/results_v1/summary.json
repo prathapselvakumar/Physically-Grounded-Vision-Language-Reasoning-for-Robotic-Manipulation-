@@ -1,0 +1,101 @@
+{
+  "open_loop": {
+    "n": 400,
+    "success": 0.4525,
+    "wrong_bin": 0.26,
+    "dropped_lost": 0.1875,
+    "damaged": 0.1,
+    "escalated": 0.0,
+    "drop_events": 0.0,
+    "mean_time": 8.229299999999476,
+    "by_category": {
+      "sample_bottle": 0.31,
+      "glass_jar": 0.64,
+      "sealed_canister": 0.41,
+      "shielded_pot": 0.45
+    }
+  },
+  "retry": {
+    "n": 400,
+    "success": 0.4625,
+    "wrong_bin": 0.26,
+    "dropped_lost": 0.13,
+    "damaged": 0.1475,
+    "escalated": 0.0,
+    "drop_events": 0.705,
+    "mean_time": 12.279669999999188,
+    "by_category": {
+      "sample_bottle": 0.32,
+      "glass_jar": 0.65,
+      "sealed_canister": 0.42,
+      "shielded_pot": 0.46
+    }
+  },
+  "haptic": {
+    "n": 400,
+    "success": 0.89,
+    "wrong_bin": 0.0975,
+    "dropped_lost": 0.0,
+    "damaged": 0.0,
+    "escalated": 0.0125,
+    "drop_events": 0.0,
+    "mean_time": 11.868910000000588,
+    "by_category": {
+      "sample_bottle": 0.95,
+      "glass_jar": 0.91,
+      "sealed_canister": 0.92,
+      "shielded_pot": 0.78
+    }
+  },
+  "grounded": {
+    "n": 400,
+    "success": 0.9225,
+    "wrong_bin": 0.065,
+    "dropped_lost": 0.0,
+    "damaged": 0.0,
+    "escalated": 0.0125,
+    "drop_events": 0.0,
+    "mean_time": 11.949130000000636,
+    "by_category": {
+      "sample_bottle": 1.0,
+      "glass_jar": 0.96,
+      "sealed_canister": 0.93,
+      "shielded_pot": 0.8
+    }
+  },
+  "electro_tactile": {
+    "n": 200,
+    "liquid_id_accuracy": 0.97,
+    "fill_mae": 0.007914043085665767,
+    "mass_pred_mae": 0.07069851161997405,
+    "anomalies_flagged": 22,
+    "debris_cases": 24,
+    "debris_flagged": 22
+  },
+  "slips_per_episode": {
+    "open_loop": {
+      "sample_bottle": 0.0,
+      "glass_jar": 0.0,
+      "sealed_canister": 0.0,
+      "shielded_pot": 0.0
+    },
+    "retry": {
+      "sample_bottle": 0.0,
+      "glass_jar": 0.0,
+      "sealed_canister": 0.0,
+      "shielded_pot": 0.0
+    },
+    "haptic": {
+      "sample_bottle": 0.82,
+      "glass_jar": 0.43,
+      "sealed_canister": 0.17,
+      "shielded_pot": 0.05
+    },
+    "grounded": {
+      "sample_bottle": 0.23,
+      "glass_jar": 0.18,
+      "sealed_canister": 0.17,
+      "shielded_pot": 0.05
+    }
+  }
+}
