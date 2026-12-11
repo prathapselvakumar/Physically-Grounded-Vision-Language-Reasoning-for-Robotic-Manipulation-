@@ -1,5 +1,0 @@
-mujoco>=3.2,<4      # 3.2.7 is the last release with Python 3.9 wheels
-numpy>=1.24
-matplotlib>=3.7
-imageio>=2.31
-pillow>=10.0
