@@ -26,7 +26,7 @@ from run_experiments import make  # noqa: E402
 
 RESULTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
 RECORD_EVERY = 40            # physics steps per frame (0.08 s)
-FPS = 25                     # playback ~2x real time
+GIF_MS = 100                 # GIF frame time, ~1.6x real time
 
 
 def _font(size):
@@ -128,7 +128,9 @@ def main():
                    "wrong_target": "FAIL: wrong container"}[res.outcome]
         dt = RECORD_EVERY * env.model.opt.timestep
         frames = annotate(env.frames, env.events, dt, name, outcome)
-        imageio.mimsave(os.path.join(out, f"{name}.gif"), frames[::2], duration=2 / FPS, loop=0)
+        clip = frames[::2]
+        imageio.mimsave(os.path.join(out, f"{name}.gif"), clip, loop=0,      # ms per frame; hold the ending
+                        duration=[GIF_MS] * (len(clip) - 1) + [2500])
         for frac in (0.15, 0.35, 0.55, 0.75, 1.0):
             i = min(int(frac * len(frames)), len(frames) - 1)
             Image.fromarray(frames[i]).save(os.path.join(out, f"{name}_frame{int(frac * 100):03d}.png"))

@@ -1,0 +1,7 @@
+  0.30s AGENT: VLM claims: target obj0, sample_bottle, contents liquid
+  0.30s AGENT: instruction: Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.
+ 13.34s AGENT: fingertip: powder, fill 0.72, P(liquid) 0.03, predicted 0.56 kg
+ 17.10s AGENT: weighed 0.78 kg
+ 17.10s AGENT: P(liquid) = 0.99: liquid_bin
+
+OUTCOME: FAIL: wrong bin

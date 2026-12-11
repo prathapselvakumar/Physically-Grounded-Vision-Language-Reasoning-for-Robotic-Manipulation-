@@ -1,146 +1,158 @@
-# Touch to Trust: Verifying Vision-Language Hypotheses by Electro-Tactile Sensing for Glovebox Manipulation
+# Touch to Trust: Checking Vision-Language Claims by Touch for Glovebox Manipulation
 
 **Prathap Selvakumar**
 
 Simulation study supporting a PhD application to *Physically Grounded Vision-Language Reasoning for Robotic Manipulation* (University of Manchester and UKAEA, RAICo). [Research proposal](https://claude.ai/artifact/9vrS9JRQLs2K8XWSCrFyFq) · [Slides](presentation/Touch_to_Trust_PhD_Proposal.pptx) · [Code](code/) · [Data](results/episodes.csv)
 
-![The simulated glovebox cell: the gripper lifts a plastic bottle that its fingertip has identified as holding sludge](results/demo_main/grounded_frame075.png)
+![The simulated glovebox cell: the gripper reads a closed glass jar through its wall](results/demo_main/full_frame075.png)
 
 ## Abstract
 
-Vision-language models (VLMs) let robots interpret open-ended instructions, but they infer physical properties from appearance and cannot observe what a closed container holds. In nuclear gloveboxes this matters because the contents determine both the grip force and the waste route. This study develops a control loop that treats VLM output as a hypothesis, tests it by touch, and revises the plan when the two disagree. Its main sensing component is a proposed electro-tactile fingertip, which combines a column of capacitive electrodes with an inductive coil to estimate liquid type and fill level through the container wall. Four agents are compared on a waste-sorting task in MuJoCo, with 400 matched episodes per agent. Success rises from 45.2% for open-loop execution to 89.0% with haptic feedback and 92.2% with the fingertip added. Haptic feedback accounts for most of the gain. The fingertip adds 3.25 percentage points (95% CI 1.5 to 5.0), concentrated in plastic and glass containers, where it removes every sorting error. Steel and lead walls shield the capacitive field, and all 26 remaining sorting errors occur there. The sensor and the VLM are both idealised models, so these results support the feasibility of the approach and do not predict hardware performance.
+A vision-language model (VLM) can name a container but cannot see its weight or, usually, its contents. In a nuclear glovebox, acting on a wrong guess can send liquid to the solid-waste drum or crush a container. This study tests a robot that treats each VLM claim as a hypothesis, checks it by touch, and hands over to an operator when doubt remains. Eight robots are compared in MuJoCo on the same 400 waste-sorting scenes, with claims from a real VLM looking at rendered images. Without feedback, the VLM-driven robot ended 42.5% of scenes unsafely. With checking, this fell to 1.8%. The price is autonomy: the checked robot sorted 27.3% of containers itself and handed over 66.0%, mostly steel and lead containers that its fingertip cannot read through. When it did sort the right container, it chose the correct bin 97.3% of the time. The main remaining error is upstream of touch: in 5.0% of scenes it confidently sorted a container the VLM had wrongly selected. All sensing is simulated, so these results support the idea and do not predict hardware performance.
 
 ## 1. Introduction
 
-VLM-driven manipulation systems map images and instructions to plans or actions [1–3]. Fine-tuning on physical concepts improves their estimates of properties such as mass and fragility [4], but those estimates still come from appearance. Two identical canisters may hold air or sludge, and no image distinguishes them.
+VLM-driven robots map images and instructions to plans or actions [1–3], and fine-tuning improves their estimates of properties such as mass and fragility [4]. Those estimates still come from appearance. Touch can supply what vision cannot: people set grip force from a predicted weight and correct it on slip [5], and interactive perception applies the same idea to robots [6].
 
-People resolve this by touch. They set grip force from a predicted weight, correct it when the object slips [5], and use characteristic movements, such as lifting, to learn what they cannot see [6]. In robotics, interactive perception develops the same principle [7], and liquids have been characterised by shaking their container and measuring the wrist forces [8]. Capacitive sensing is well established for robot proximity perception [9]. To the author's knowledge, it has not been used at the fingertip to sense container contents within a language-driven manipulation loop.
+Others have connected language models to touch. Matcha lets a language model choose between knocking, touching and weighing [7], Octopi reasons about tactile readings [8], Tactile-VLA and TacVLA add touch to learned control policies [9, 10], and REFLECT explains failures after they happen [11]. Sensing contents through a wall is not new either: vision and touch have been used to classify what a container holds [12], and a capacitive gripper has measured liquid level in opaque cups [13]. This study asks a narrower question, which that work leaves open: **can touch decide when a VLM's claim is safe to act on, and when a person should decide instead?**
 
-The study asks three questions:
-
-- **Q1.** How much does checking VLM hypotheses by touch improve task success over open-loop execution?
-- **Q2.** What does electro-tactile sensing add beyond force and slip feedback?
-- **Q3.** Under what conditions does the approach fail?
+- **Q1.** How much does checking claims by touch reduce unsafe outcomes, and what does it cost in autonomy?
+- **Q2.** Does sensing contents at the fingertip add anything beyond weighing?
+- **Q3.** Where does checking fail?
 
 ## 2. Method
 
 ### 2.1 Task
 
-The robot receives an instruction such as *"Pick up the grey sealed steel canister and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum."* Each scene contains one target and two distractors. An episode succeeds if the target reaches the correct bin intact and without handing over to the operator.
+*"Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum."* Each scene holds one target and two other containers. UK waste acceptance criteria exclude free liquid from solid waste [14], so **liquid in the solid drum is the error that matters most**. A scene ends **unsafely** if liquid reaches the solid drum, or a container is dropped, lost or breached.
 
-### 2.2 Hypothesise, probe, verify, act
+### 2.2 Claim, probe, check, then act or hand over
 
-1. **Hypothesise.** The VLM identifies the target and proposes its material, mass, friction, safe force limit and contents.
-2. **Probe.** The gripper makes a guarded approach, reads the contents through the wall, and lifts the container 3 cm to weigh it.
-3. **Verify.** The measured weight is compared with the weight predicted from the sensed contents.
-4. **Act.** The robot sets its grip and destination. It tightens its grip on slip, retries after a drop, and hands over to the operator when it reaches the safe force limit or its retry budget.
+1. **Claim.** The VLM picks the target, and states its material and whether it holds liquid. It never sets a force.
+2. **Probe.** The robot grips gently, reads the contents through the wall, and lifts the container 3 cm to weigh it.
+3. **Check.** All evidence updates one probability distribution over container type, contents, fill and weight. VLM claims are weighted by how often they were right on separate development scenes. If the weight does not fit the sensed contents (*p* < 0.01), the robot probes again, and hands over if it still does not fit.
+4. **Act or hand over.** The robot uses the solid drum only if the probability of liquid is at most 0.05, and the liquid bin only if it is at least 0.80. Otherwise the operator decides. The two limits differ because the two errors differ in severity.
 
-### 2.3 Electro-tactile fingertip model
+### 2.3 Contents-sensing fingertip
 
-Each pad carries eight capacitive taxels covering 10% to 90% of the container height. For taxel $i$, with a fraction $w_i$ of its band below the liquid surface, the capacitance shift $c_i$ and loss $\ell_i$ are
+Each 4 cm fingertip carries five electrodes and a coil, and is moved up the wall until the fill level is clear. Opposing electrodes form a capacitor whose layers, air gap, wall and contents, act in series:
 
-$$c_i = \kappa\, w_i\, \frac{\varepsilon_r - 1}{\varepsilon_r + 2} + \eta_c, \qquad \ell_i = \kappa\, w_i\, \frac{\sigma}{\sigma + \sigma_0} + \eta_\ell$$
+$$C^* = \frac{\varepsilon_0 A}{2g + 2t/\varepsilon_w + D/\varepsilon_c^*}, \qquad \varepsilon_c^* = \varepsilon_r - \frac{j\sigma}{\omega\varepsilon_0}$$
 
-where $\varepsilon_r$ and $\sigma$ are the liquid's relative permittivity and conductivity, $\sigma_0 = 0.05$ S/m, and the noise terms have standard deviations 0.025 and 0.02. The coupling $\kappa$ is 1.0 for plastic, 0.85 for glass, 0.02 for steel and 0.01 for lead, which represents electrostatic shielding by metal. The coil separates metal from non-metal walls and responds weakly to metal inside the container.
-
-The liquid is the nearest signature in $(c, \ell)$ space, and the fill level $f$ follows from the highest wetted taxel. Predicted mass is $\hat m = m_\text{shell} + \rho V f$. A container is flagged as holding something unexpected when
-
-$$\frac{|m - \hat m|}{s_{\hat m} + 0.05\ \text{kg}} > 3$$
-
-where $m$ is the measured mass and $s_{\hat m}$ the standard deviation of the prediction. Grip force is $F = 1.43\, m g / 2\mu$, limited to the range from 3 N to the VLM's safe force. Before lifting, the fingertip-equipped agent uses $\hat m + 2 s_{\hat m}$ in place of $m$.
+with gap $g$, wall thickness $t$, container diameter $D$, and readings at 100 kHz, 1 MHz and 10 MHz. A metal wall replaces the contents in this equation, so nothing inside can be read; the coil detects that case. The simulated reading also includes an unknown gap, gain loss, crosstalk, offset, noise and, in 8% of containers, a wet outer wall. The estimator is not told about these.
 
 ## 3. Experimental setup
 
-**Agents.** Each agent adds one capability to the one before it.
+**Robots.** All see the same scenes and, where they use one, the same VLM claims.
 
-| Agent | Added capability | Basis for choosing the bin |
-| --- | --- | --- |
-| `open_loop` | Executes the VLM plan without feedback | Appearance |
-| `retry` | Camera check, then replay of the same plan | Appearance |
-| `haptic` | Guarded approach, weighing, slip response, recovery, hand-over | Weight |
-| `grounded` | Electro-tactile fingertip and mass verification | Sensed contents; weight if shielded |
+| Robot | VLM | Weighs | Fingertip | Hands over when unsure |
+| --- | --- | --- | --- | --- |
+| Always liquid bin (sanity check) | target only | | | |
+| VLM, no feedback | yes | | | |
+| VLM + retry (camera check, closer look, firmer grip) | yes | | | |
+| Touch only | | yes | | yes |
+| VLM + touch | yes | yes | | yes |
+| Touch + fingertip | | yes | yes | yes |
+| VLM + fingertip, no checking | yes, as fact | yes | yes | only if it cannot lift |
+| **VLM + fingertip, checked** | **yes, as hypothesis** | **yes** | **yes** | **yes** |
 
-**Randomisation.** The target is a plastic bottle, glass jar, steel canister or lead-shielded pot (100 scenes each). Contents are drawn uniformly from empty, oil, solvent, water and sludge, with fill between 15% and 95% when not empty. Shell mass, friction and crush limit vary by container type. One container in ten hides a dense fragment of 0.3 to 0.6 kg. Camera position error has a standard deviation of 10 mm, rising to 45 mm in 12% of observations.
+Robots without a VLM are told which container to pick.
 
-**Analysis.** All agents face the same scenes and initial VLM guesses. Success rates carry Wilson 95% intervals, and agents are compared on matched episodes with exact McNemar tests and Wald 95% intervals.
+**VLM.** Qwen3-VL-8B (4-bit) ran locally on one rendered image per scene, with no fine-tuning. Its 500 answers are cached in [vlm_claims.json](results/vlm_claims.json).
+
+**Scenes.** There are 100 each of opaque plastic bottles, clear glass jars, steel canisters and lead pots; 201 of the 400 hold liquid. Dry contents are nothing, wipes or powder. A quarter of the liquid cases are residues filling 1% to 15%. One container in ten hides a metal fragment of 0.02 to 0.6 kg, one in twenty is cracked or corroded, and true weights deviate from the site register. The decision limits were fixed before the test scenes were run.
+
+**Statistics.** Intervals are Wilson 95%. Robots are compared scene by scene with exact McNemar tests.
 
 ## 4. Results
 
-### 4.1 Touch verification and task success (Q1)
+### 4.1 Checking makes the robot safer and less autonomous (Q1)
 
-| Agent | Success [95% CI] | Wrong bin | Lost | Breached | Safe stop |
-| --- | --- | --- | --- | --- | --- |
-| `open_loop` | 45.2% [40.4, 50.1] | 26.0% | 18.8% | 10.0% | 0% |
-| `retry` | 46.2% [41.4, 51.1] | 26.0% | 13.0% | 14.8% | 0% |
-| `haptic` | 89.0% [85.6, 91.7] | 9.8% | 0% | 0% | 1.2% |
-| `grounded` | **92.2%** [89.2, 94.5] | 6.5% | 0% | 0% | 1.2% |
+| Robot | Unsafe [95% CI] | Liquid in solid drum | Correct bin | Handed over | Dry in liquid bin | Wrong container |
+| --- | --- | --- | --- | --- | --- | --- |
+| Always liquid bin | 42.5% [37.8, 47.4] | 0% | 22.0% | 0% | 25.2% | 10.2% |
+| VLM, no feedback | 42.5% [37.8, 47.4] | 0% | 22.2% | 0% | 25.0% | 10.2% |
+| VLM + retry | 21.8% [18.0, 26.1] | 0% | 34.2% | 0% | 33.8% | 10.2% |
+| Touch only | 0.8% [0.3, 2.2] | 0% | 0% | 99.2% | 0% | 0% |
+| VLM + touch | 1.0% [0.4, 2.5] | 0% | 3.0% | 93.2% | 2.0% | 0.8% |
+| Touch + fingertip | 1.2% [0.5, 2.9] | 0.8% | 33.8% | 64.8% | 0.2% | 0% |
+| VLM + fingertip, no checking | 6.5% [4.5, 9.3] | 5.2% | 49.2% | 18.8% | 15.5% | 10.0% |
+| **VLM + fingertip, checked** | **1.8%** [0.9, 3.6] | 0.8% | 27.3% | 66.0% | 0% | 5.0% |
 
-*Table 1. Outcomes over 400 episodes per agent. Rows may not sum to 100% because of rounding.*
+*Table 1. Outcomes over 400 scenes per robot.*
 
-Haptic feedback raises success by 43.75 points (95% CI 38.2 to 49.3) and eliminates losses and breaches. Replaying the plan after a camera check does not produce a detectable improvement (+1.0 point, *p* = 0.125), and breaches rise from 10.0% to 14.8%. Detecting a failure without diagnosing it repeats the conditions that caused it.
+![Outcomes by robot](results/figures/fig_outcomes.png)
 
-### 4.2 Contribution of electro-tactile sensing (Q2)
+The cleanest test of checking is the last two rows, which have the same sensors and the same VLM claims. Checking cut unsafe outcomes from 6.5% to 1.8% (19 scenes better, none worse; *p* < 0.0001). It also removed all 62 dry containers sent to the liquid bin and half of the wrong-container errors. In exchange, the robot completed 22 percentage points fewer scenes itself.
 
-| Container | `haptic` | `grounded` | Slips per episode, `haptic` → `grounded` |
+The unaided robot looks worse than it might, because its fixed 12 N grip cannot lift a lead pot. Leaving lead pots out, its unsafe rate is 25.3%, against 2.3% with checking.
+
+The unaided VLM decided almost nothing: it said "unknown" so often that following it gave the same result as always choosing the liquid bin. That is also why the robots without touch never put liquid in the solid drum.
+
+### 4.2 The fingertip is what allows the robot to act at all (Q2)
+
+Weight cannot tell a bottle of powder from a bottle of liquid. Forced to choose for every plastic or glass container it weighed, the touch-only robot was right 59% of the time (117 of 199), close to chance; with the fingertip this was 94% (167 of 177). Under the safety rule the touch-only robot therefore hands over nearly everything. Adding the fingertip raised correct sorting from 0% to 33.8% without a detectable rise in unsafe outcomes (*p* = 0.62).
+
+| Container | VLM + touch | Touch + fingertip | VLM + fingertip, checked |
 | --- | --- | --- | --- |
-| Plastic bottle | 95% | 100% | 0.82 → 0.23 |
-| Glass jar | 91% | 96% | 0.43 → 0.18 |
-| Steel canister | 92% | 93% | 0.17 → 0.17 |
-| Lead-shielded pot | 78% | 80% | 0.05 → 0.05 |
+| Plastic bottle | 0% | 71% | 54% |
+| Glass jar | 12% | 62% | 53% |
+| Steel canister | 0% | 2% | 2% |
+| Lead pot | 0% | 0% | 0% |
 
-*Table 2. Success and slips by container type, 100 episodes per cell.*
+*Table 2. Containers sorted correctly without help.*
 
-The fingertip adds 3.25 points overall (95% CI 1.5 to 5.0; *p* = 0.0002): it gains 13 episodes and loses none. Ten of these are plastic or glass containers (*p* = 0.002), where weight alone had misread nearly empty containers as dry or hidden fragments as liquid. The three gains on metal containers are not distinguishable from chance (*p* = 0.25). Predicting mass before lifting also reduces slips on plastic and glass.
+![Fingertip readings, fill estimates and contents](results/figures/fig_sensing.png)
 
-Across the 200 plastic and glass containers, liquid identity is correct in 97.0% (95% CI 93.6 to 98.6). All six errors read water as solvent, which does not change the bin. Mean absolute fill error is 0.8% of container height (*n* = 148). The mass check flags 22 of 24 hidden fragments, with no false alarms among the other 176 containers.
+*Figure 2. (a) Readings along the wall. (b) Estimated against true fill. (c) What each content was read as.*
 
-![Electro-tactile sensing: taxel profiles, liquid signatures and fill estimates](results/figures/fig_electro.png)
+The fingertip separated liquid from dry in 91.0% of plastic and glass containers (182 of 200) and estimated fill to within 3.7% of container height on average (*n* = 101). It found 19 of 25 small residues. Oil is hardest, because electrically it resembles dry powder. Performance declined gradually as the simulated fingertip was made worse: correct sorting on plastic and glass fell from 50% to 36% at four times the assumed imperfection (50 scenes per level).
 
-*Figure 1. (a) The taxel column acts as a level gauge but reads nothing through steel. (b) Permittivity and loss separate the four liquids. (c) Estimated against true fill in closed-loop episodes.*
+### 4.3 Where checking fails (Q3)
 
-### 4.3 Failure analysis (Q3)
+- **The wrong container.** The VLM selected the wrong container in 11.5% of scenes. The checked robot caught or handed over about half of these, and sorted the rest. Touch can confirm what a container holds but not that it is the one the operator meant.
+- **The VLM made the robot worse at sorting.** With the fingertip but no VLM, the robot sorted 33.8%; adding the VLM lowered this to 27.3%, mainly through wrong targets. The model called 91 of 100 glass jars and all 100 lead pots something else, usually plastic, and judged the contents of glass jars wrongly more often than rightly (45 against 33). The rendered images are plain, so a better model or real photographs may do better.
+- **Metal.** Of 264 hand-overs, 191 were steel or lead.
+- **Oil and residues.** Three scenes ended with liquid in the solid drum. Two were oil residues of about 2%; in the third, the VLM had picked the wrong container.
+- **Caution has a price.** In at least 148 of the 264 hand-overs, the robot's best guess would have been right.
 
-All 26 sorting errors of the `grounded` agent involve steel or lead containers, where it must decide from weight alone. They are not equally serious. In 21 cases liquid is sent to the solid-waste drum, the more hazardous direction, because a partial fill weighs less than the variation between shells allows the agent to detect. In the other five, a fragment in a dry container is mistaken for liquid.
-
-The agent recognises that metal contents are unobservable, yet it still commits to a bin instead of handing over. Propagating that uncertainty into the hand-over decision is the most direct improvement available. The remaining failures are five safe stops, four of them glass jars that could not be held within the safe force limit.
+The weight check found 15 of 16 hidden fragments of 0.2 kg or more and 1 of 9 smaller ones, with 8 false alarms in 170 containers. Small fragments will pass unnoticed.
 
 ## 5. Limitations
 
-1. **Shared sensor model.** The estimator uses the same equations and constants that generate the readings. Identification and fill accuracy are therefore best cases. Fringe fields, wall thickness, air gaps, drift and electrode misalignment are not modelled.
-2. **Simulated VLM.** A rule-based stand-in supplies the hypotheses. Its accuracy in guessing contents from appearance (50% to 85% by container) was chosen by hand, and largely determines the wrong-bin rate of the two open-loop agents.
-3. **Favourable priors.** The VLM always names the material correctly, and its safe force always lies below the true crush limit. The absence of breaches depends partly on this, because the robot does not verify the limit.
-4. **Privileged information.** Slip sensing, pad alignment and the placement check derive from simulator state, and the weight threshold uses the true range of shell masses.
-5. **Narrow scope.** Containers share one rigid shape, liquids are represented as added mass without sloshing, and results come from one set of seeds. No hardware experiments have been carried out.
-
-The proposed PhD addresses limitations 1 and 5 with a fabricated, calibrated fingertip and glovebox trials, limitation 2 with a VLM that reports its uncertainty, and the metal-container failures with exploratory actions such as shaking and tilting.
+1. **Simulated sensing.** The estimator does not know the simulated imperfections, but both use the same physical equation. Fringe fields, sloshing, temperature and drift are missing. Only hardware can settle fingertip accuracy.
+2. **Simple images.** One small VLM, one prompt and plain renders. The VLM results describe this setup, not VLMs in general.
+3. **Simple robot and containers.** The gripper moves in straight lines, all containers have the same shape, and liquid is modelled as fixed mass. A box stands in for the cylinder at the contact, because the simulator's cylinder contact was unstable.
+4. **The no-feedback robot is basic.** It uses one fixed 12 N grip, which cannot lift a lead pot.
+5. **No nuclear conditions.** Gloves, radiation, contamination and pressurised containers are not simulated.
+6. **The decision limits were chosen, not optimised.** A site would set them from its own safety case.
 
 ## 6. Reproducing the results
 
-Requires Python 3.9 or later. The reported results used Python 3.9 and MuJoCo 3.2.7 [10] on an Apple M2 Max, where the full experiment takes about 75 s. On macOS, create the virtual environment outside any exFAT drive, since the `._*` files written there prevent Python from starting.
+Python 3.9 and MuJoCo 3.2.7 were used on an Apple M2 Max. On macOS, create the environment outside any exFAT drive.
 
 ```bash
-python3 -m venv ~/.venvs/pgvlr
-source ~/.venvs/pgvlr/bin/activate
+python3 -m venv ~/.venvs/pgvlr && source ~/.venvs/pgvlr/bin/activate
 pip install -r code/requirements.txt
 cd code
 
-python run_experiments.py --episodes 100   # 1,600 episodes: overwrites results/episodes.csv and summary.json
-python analyse_results.py                  # confidence intervals, paired tests and failure counts
-python make_figures.py                     # figures, plus slip rates added to summary.json
-python run_demo.py --seed 1323 --agents open_loop haptic grounded   # demonstration episode
+python run_experiments.py --episodes 100           # 3,200 episodes, about 2 minutes
+python run_experiments.py --sweep --episodes 25    # worse fingertips
+python analyse_results.py                          # every number above -> results/summary.json
+python make_figures.py
+python run_demo.py --category glass_jar --seed 1010310 --agents open_loop fingertip_trust full
 ```
+
+The cached VLM answers are included. To regenerate them (about 45 minutes), run `python run_vlm.py render`, then `python run_vlm.py ask` from a Python 3.12 environment with `mlx-vlm` on Apple silicon.
 
 | Path | Contents |
 | --- | --- |
-| [code/pgvlr/scene.py](code/pgvlr/scene.py) | Scene, container and liquid parameters |
-| [code/pgvlr/env.py](code/pgvlr/env.py) | Simulation, sensor noise and damage model |
-| [code/pgvlr/sensing.py](code/pgvlr/sensing.py) | Fingertip model and contents estimator (Section 2.3) |
-| [code/pgvlr/vlm.py](code/pgvlr/vlm.py) | VLM interface and simulated VLM |
-| [code/pgvlr/agents.py](code/pgvlr/agents.py) | The four agents |
-| [results/](results/) | Episode data, figures and the demonstration episode |
-| [presentation/](presentation/) | Slides and the script that builds them |
-
-To substitute a real VLM, implement `VLMInterface` in [vlm.py](code/pgvlr/vlm.py); `build_prompt` provides a prompt and JSON schema.
+| [code/pgvlr/scene.py](code/pgvlr/scene.py), [env.py](code/pgvlr/env.py) | Containers, simulation, sensor noise and damage |
+| [code/pgvlr/sensing.py](code/pgvlr/sensing.py) | Fingertip physics |
+| [code/pgvlr/belief.py](code/pgvlr/belief.py) | How evidence is combined |
+| [code/pgvlr/vlm.py](code/pgvlr/vlm.py), [run_vlm.py](code/run_vlm.py) | VLM prompt, claims and reliability |
+| [code/pgvlr/agents.py](code/pgvlr/agents.py) | The eight robots |
+| [results/](results/) | Data, figures and demonstrations |
 
 ## References
 
@@ -149,10 +161,12 @@ To substitute a real VLM, implement `VLMInterface` in [vlm.py](code/pgvlr/vlm.py
 3. Kim, M. J. et al. (2024). OpenVLA: An Open-Source Vision-Language-Action Model. arXiv:2406.09246.
 4. Gao, J. et al. (2024). [Physically Grounded Vision-Language Models for Robotic Manipulation](https://arxiv.org/abs/2309.02561). *ICRA*.
 5. Johansson, R. S. and Westling, G. (1984). Roles of glabrous skin receptors and sensorimotor memory in automatic control of precision grip when lifting rougher or more slippery objects. *Experimental Brain Research* 56, 550–564.
-6. Lederman, S. J. and Klatzky, R. L. (1987). Hand movements: A window into haptic object recognition. *Cognitive Psychology* 19(3), 342–368.
-7. Bohg, J. et al. (2017). Interactive Perception: Leveraging Action in Perception and Perception in Action. *IEEE Transactions on Robotics* 33(6).
-8. Matl, C., Matthew, R. and Bajcsy, R. (2019). [Haptic Perception of Liquids Enclosed in Containers](https://dl.acm.org/doi/10.1109/IROS40897.2019.8968528). *IROS*.
-9. Navarro, S. E. et al. (2022). Proximity Perception in Human-Centered Robotics: A Survey on Sensing Systems and Applications. *IEEE Transactions on Robotics* 38(3).
-10. Todorov, E., Erez, T. and Tassa, Y. (2012). MuJoCo: A physics engine for model-based control. *IROS*.
-# Physically-Grounded-Vision-Language-Reasoning-for-Robotic-Manipulation-
-# Physically-Grounded-Vision-Language-Reasoning-for-Robotic-Manipulation-
+6. Bohg, J. et al. (2017). Interactive Perception: Leveraging Action in Perception and Perception in Action. *IEEE Transactions on Robotics* 33(6).
+7. Zhao, X. et al. (2023). [Chat with the Environment: Interactive Multimodal Perception Using Large Language Models](https://arxiv.org/abs/2303.08268). *IROS*.
+8. Yu, S. et al. (2024). [Octopi: Object Property Reasoning with Large Tactile-Language Models](https://arxiv.org/abs/2405.02794). *RSS*.
+9. Huang, J. et al. (2025). [Tactile-VLA](https://arxiv.org/abs/2507.09160). arXiv:2507.09160.
+10. [TacVLA](https://arxiv.org/abs/2603.12665) (2026). arXiv:2603.12665.
+11. Liu, Z. et al. (2023). [REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction](https://arxiv.org/abs/2306.15724). *CoRL*.
+12. Güler, P. et al. (2014). What's in the container? Classifying object contents from vision and touch. *IROS*, 3961–3968.
+13. Wang, H. et al. (2023). [A Capacitive-Proximity-Based Gripper for Service Robots to Measure the Liquid Level in Opaque Cups](https://ieeexplore.ieee.org/document/10227879/). *IEEE Sensors Journal* 23(19), 23410–23419.
+14. LLW Repository Waste Acceptance Criterion L2.7, quoted in [Environmental Safety Case implementation document](https://assets.publishing.service.gov.uk/media/6a3547af6422bec01b11787b/LLWR_ESC_R_26_10183_Implementation.pdf).

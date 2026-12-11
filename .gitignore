@@ -1,0 +1,27 @@
+# macOS and exFAT side files
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Local settings and secrets
+.claude/settings.local.json
+.env
+.env.*
+
+# Editors
+.idea/
+.vscode/
+*.swp
+~$*
+
+# Regenerate with: run_vlm.py render, run_experiments.py --dev
+results/vlm_images/
+results/dev.csv

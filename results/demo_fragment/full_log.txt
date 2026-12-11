@@ -1,0 +1,9 @@
+  0.30s AGENT: VLM claims: target obj0, sample_bottle, contents unknown
+  0.30s AGENT: instruction: Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.
+ 13.49s AGENT: fingertip: wipes, fill 0.74, P(liquid) 0.00, predicted 0.23 kg
+ 17.25s AGENT: weighed 0.47 kg
+ 17.25s AGENT: weight does not fit the sensed contents (p = 0.002): probing again
+ 26.14s AGENT: fingertip: wipes, fill 0.82, P(liquid) 0.00, predicted 0.22 kg
+ 28.25s AGENT: hand over to operator: unexplained weight
+
+OUTCOME: HANDED OVER to operator

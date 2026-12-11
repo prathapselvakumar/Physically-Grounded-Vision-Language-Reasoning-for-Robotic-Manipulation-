@@ -41,7 +41,7 @@ def stacked(ax, groups):
                     ax.text(left + v / 2, i, f"{v:.0f}", ha="center", va="center", fontsize=8.5,
                             color=INK if col in ("#c3c2b7", "#eda100", "#1baf7a") else "white")
                 left += v
-    ax.invert_yaxis()
+    ax.set_ylim(len(groups) - 0.5, -0.5)
     ax.set_xlim(0, 100)
     ax.spines["left"].set_visible(False)
     ax.tick_params(axis="y", length=0)
@@ -72,7 +72,7 @@ def fig_by_category(rows):
         ax.set_title(lab, loc="left", fontsize=9.5, color=INK)
         ax.set_xlabel("Share of scenes (%)")
     axs[0].set_yticks(range(len(show)), [LABEL[a] for a in show], color=INK)
-    axs[0].set_ylim(len(show) - 0.5, -0.5)
+
     legend(fig, 1.0)
     fig.tight_layout(rect=(0, 0, 1, 0.92))
     fig.savefig(os.path.join(FIG, "fig_by_category.png"), dpi=200)

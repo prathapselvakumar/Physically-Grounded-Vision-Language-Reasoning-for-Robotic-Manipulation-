@@ -1,0 +1,4 @@
+  0.30s AGENT: VLM claims: target obj0, sample_bottle, contents unknown
+  0.30s AGENT: instruction: Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.
+
+OUTCOME: FAIL: wrong bin
