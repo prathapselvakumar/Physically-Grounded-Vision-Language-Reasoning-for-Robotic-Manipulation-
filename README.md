@@ -4,7 +4,12 @@
 
 Simulation study supporting a PhD application to *Physically Grounded Vision-Language Reasoning for Robotic Manipulation* (University of Manchester and UKAEA, RAICo). [Research proposal](https://claude.ai/artifact/9vrS9JRQLs2K8XWSCrFyFq) · [Slides](presentation/Touch_to_Trust_PhD_Proposal.pptx) · [Code](code/) · [Data](results/episodes.csv)
 
-![The simulated glovebox cell: the gripper reads a closed glass jar through its wall](results/demo_main/full_frame075.png)
+| Believes the model | Checks by touch |
+| --- | --- |
+| ![The robot follows the model and puts a jar of dry powder in the blue liquid-waste bin](results/demo_main/open_loop.gif) | ![The robot reads and weighs the same jar, then puts it in the yellow solid-waste drum](results/demo_main/full.gif) |
+| **Wrong bin.** The model said the jar holds liquid. | **Correct bin.** Touch found dry powder. |
+
+*The same simulated scene, sorted by two robots. The jar holds dry powder.*
 
 ## Abstract
 
