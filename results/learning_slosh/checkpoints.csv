@@ -1,0 +1,81 @@
+method,seed,episode,val_score,test_score,outcomes,keys
+uniform,0,20000,-0.9163,-0.6076,"{""handover"": 314, ""_probed"": 29, ""_weighed"": 23, ""_tests"": 92, ""_refused_drum"": 107, ""success"": 52, ""misroute"": 32, ""success+frag"": 1, ""misroute+frag"": 1}",15019
+uniform,0,100000,-0.8387,-0.5441,"{""handover"": 303, ""_probed"": 22, ""_weighed"": 74, ""_tests"": 192, ""_refused_drum"": 65, ""success"": 64, ""misroute"": 30, ""success+frag"": 2, ""misroute+frag"": 1}",27404
+uniform,0,500000,-0.3442,-0.2457,"{""handover"": 337, ""_probed"": 40, ""_weighed"": 95, ""_tests"": 276, ""_refused_drum"": 50, ""success"": 55, ""misroute"": 6, ""success+frag"": 2}",47794
+uniform,1,20000,-0.7456,-0.8870,"{""misroute"": 47, ""_probed"": 24, ""_weighed"": 30, ""_tests"": 95, ""_refused_drum"": 39, ""handover"": 321, ""success"": 29, ""misroute+frag"": 2, ""success+frag"": 1}",17128
+uniform,1,100000,-0.6143,-0.7889,"{""misroute"": 44, ""_probed"": 17, ""_weighed"": 70, ""_tests"": 176, ""_refused_drum"": 82, ""handover"": 316, ""success"": 39, ""success+frag"": 1}",33551
+uniform,1,500000,-0.5931,-0.7989,"{""misroute"": 44, ""_probed"": 6, ""_weighed"": 57, ""_tests"": 135, ""_refused_drum"": 88, ""handover"": 311, ""success"": 43, ""hazard"": 1, ""success+frag"": 1}",51935
+uniform,2,20000,-0.5123,-0.6914,"{""handover"": 356, ""_probed"": 37, ""_weighed"": 85, ""_tests"": 170, ""_refused_drum"": 84, ""misroute"": 29, ""success"": 14, ""misroute+frag"": 1}",18094
+uniform,2,100000,-0.6819,-0.7726,"{""handover"": 297, ""_probed"": 109, ""_weighed"": 73, ""_tests"": 215, ""_refused_drum"": 90, ""success"": 56, ""misroute"": 42, ""hazard"": 1, ""misroute+frag"": 2, ""success+frag"": 2}",34526
+uniform,2,500000,-0.4618,-0.4051,"{""success"": 83, ""_probed"": 226, ""_weighed"": 65, ""_tests"": 418, ""_refused_drum"": 98, ""handover"": 292, ""hazard"": 1, ""misroute+frag"": 1, ""misroute"": 21, ""success+frag"": 2}",58917
+uniform,3,20000,-0.4363,-0.4305,"{""handover"": 371, ""_probed"": 34, ""_weighed"": 31, ""_tests"": 110, ""_refused_drum"": 101, ""success"": 18, ""misroute"": 10, ""misroute+frag"": 1}",15057
+uniform,3,100000,-0.3779,-0.4073,"{""handover"": 365, ""_probed"": 66, ""_weighed"": 44, ""_tests"": 181, ""_refused_drum"": 83, ""success"": 24, ""misroute"": 11}",33883
+uniform,3,500000,-0.3382,-0.3342,"{""handover"": 356, ""_probed"": 61, ""_weighed"": 49, ""_tests"": 179, ""_refused_drum"": 83, ""success"": 35, ""misroute"": 8, ""success+frag"": 1}",53679
+uniform,4,20000,-0.3081,-0.3716,"{""handover"": 364, ""_probed"": 17, ""_weighed"": 79, ""_tests"": 204, ""_refused_drum"": 164, ""success"": 28, ""misroute"": 7, ""misroute+frag"": 1}",15414
+uniform,4,100000,-0.2784,-0.3385,"{""handover"": 369, ""_probed"": 11, ""_weighed"": 71, ""_tests"": 172, ""_refused_drum"": 172, ""success"": 26, ""misroute"": 4, ""misroute+frag"": 1}",28212
+uniform,4,500000,-0.2074,-0.2993,"{""handover"": 361, ""_probed"": 3, ""_weighed"": 96, ""_tests"": 223, ""_refused_drum"": 176, ""misroute"": 4, ""success"": 34, ""success+frag"": 1}",49546
+vcbm,0,20000,0.1612,0.1289,"{""success"": 182, ""_probed"": 201, ""_weighed"": 246, ""_tests"": 1151, ""_refused_drum"": 5, ""handover"": 210, ""hazard"": 2, ""success+frag"": 4, ""misroute"": 2}",480
+vcbm,0,100000,0.2661,0.2355,"{""success"": 228, ""_probed"": 368, ""_weighed"": 328, ""_tests"": 1557, ""_refused_drum"": 12, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 3}",549
+vcbm,0,500000,0.2823,0.2721,"{""success"": 232, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1337, ""_refused_drum"": 15, ""handover"": 155, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",585
+vcbm,0,750000,0.2822,0.2721,"{""success"": 232, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1337, ""_refused_drum"": 15, ""handover"": 155, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",592
+vcbm,0,1000000,0.2833,0.2728,"{""success"": 232, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1324, ""_refused_drum"": 15, ""handover"": 155, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",602
+vcbm,0,1250000,0.2822,0.2720,"{""success"": 232, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1339, ""_refused_drum"": 15, ""handover"": 155, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",603
+vcbm,0,1500000,0.2816,0.2717,"{""success"": 232, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1345, ""_refused_drum"": 15, ""handover"": 155, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",609
+vcbm,0,1750000,0.2822,0.2720,"{""success"": 232, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1339, ""_refused_drum"": 15, ""handover"": 155, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",618
+vcbm,0,2000000,0.2831,0.2724,"{""success"": 232, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1332, ""_refused_drum"": 15, ""handover"": 155, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",622
+vcbm,0,2250000,0.2707,0.2691,"{""success"": 230, ""_probed"": 331, ""_weighed"": 324, ""_tests"": 1270, ""_refused_drum"": 14, ""handover"": 157, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",622
+vcbm,0,2500000,0.2710,0.2728,"{""success"": 231, ""_probed"": 331, ""_weighed"": 324, ""_tests"": 1262, ""_refused_drum"": 14, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",626
+vcbm,0,2750000,0.2739,0.2761,"{""success"": 231, ""_probed"": 331, ""_weighed"": 324, ""_tests"": 1196, ""_refused_drum"": 14, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",631
+vcbm,0,3000000,0.2739,0.2761,"{""success"": 231, ""_probed"": 331, ""_weighed"": 324, ""_tests"": 1196, ""_refused_drum"": 14, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",632
+vcbm,1,20000,0.1799,0.1450,"{""success"": 185, ""_probed"": 185, ""_weighed"": 218, ""_tests"": 1012, ""_refused_drum"": 10, ""handover"": 207, ""misroute"": 2, ""hazard"": 2, ""success+frag"": 4}",475
+vcbm,1,100000,0.2793,0.2726,"{""success"": 233, ""_probed"": 361, ""_weighed"": 366, ""_tests"": 1395, ""_refused_drum"": 14, ""handover"": 154, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",540
+vcbm,1,500000,0.2686,0.2734,"{""success"": 230, ""_probed"": 322, ""_weighed"": 323, ""_tests"": 1189, ""_refused_drum"": 12, ""handover"": 157, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",570
+vcbm,1,750000,0.2740,0.2763,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1197, ""_refused_drum"": 12, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",579
+vcbm,1,1000000,0.2775,0.2796,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1127, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",583
+vcbm,1,1250000,0.2800,0.2825,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1069, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",583
+vcbm,1,1500000,0.2792,0.2821,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1077, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",590
+vcbm,1,1750000,0.2789,0.2814,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1091, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",596
+vcbm,1,2000000,0.2788,0.2813,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1093, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",598
+vcbm,1,2250000,0.2790,0.2814,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1091, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",600
+vcbm,1,2500000,0.2787,0.2813,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1093, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",603
+vcbm,1,2750000,0.2788,0.2813,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1093, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",603
+vcbm,1,3000000,0.2794,0.2815,"{""success"": 231, ""_probed"": 324, ""_weighed"": 323, ""_tests"": 1089, ""_refused_drum"": 13, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",605
+vcbm,2,20000,0.1426,0.0849,"{""success"": 177, ""_probed"": 315, ""_weighed"": 266, ""_tests"": 1293, ""_refused_drum"": 10, ""handover"": 210, ""hazard"": 2, ""success+frag"": 8, ""misroute"": 3}",453
+vcbm,2,100000,0.2784,0.2478,"{""success"": 232, ""_probed"": 367, ""_weighed"": 331, ""_tests"": 1561, ""_refused_drum"": 16, ""misroute"": 3, ""hazard"": 2, ""success+frag"": 9, ""handover"": 154}",544
+vcbm,2,500000,0.2801,0.2602,"{""success"": 232, ""_probed"": 367, ""_weighed"": 302, ""_tests"": 1321, ""_refused_drum"": 13, ""misroute"": 3, ""hazard"": 2, ""success+frag"": 9, ""handover"": 154}",576
+vcbm,2,750000,0.2796,0.2599,"{""success"": 232, ""_probed"": 367, ""_weighed"": 337, ""_tests"": 1327, ""_refused_drum"": 13, ""misroute"": 3, ""hazard"": 2, ""success+frag"": 9, ""handover"": 154}",580
+vcbm,2,1000000,0.2478,0.2293,"{""success"": 222, ""_probed"": 367, ""_weighed"": 320, ""_tests"": 1323, ""_refused_drum"": 13, ""misroute"": 3, ""hazard"": 2, ""success+frag"": 8, ""handover"": 165}",591
+vcbm,2,1250000,0.2850,0.2640,"{""success"": 233, ""_probed"": 365, ""_weighed"": 302, ""_tests"": 1309, ""_refused_drum"": 13, ""misroute"": 3, ""hazard"": 2, ""success+frag"": 9, ""handover"": 153}",602
+vcbm,2,1500000,0.2655,0.2722,"{""success"": 233, ""_probed"": 365, ""_weighed"": 302, ""_tests"": 1139, ""_refused_drum"": 16, ""misroute"": 3, ""hazard"": 2, ""success+frag"": 9, ""handover"": 153}",605
+vcbm,2,1750000,0.2883,0.2767,"{""success"": 231, ""_probed"": 365, ""_weighed"": 302, ""_tests"": 1179, ""_refused_drum"": 16, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",611
+vcbm,2,2000000,0.2876,0.2759,"{""success"": 231, ""_probed"": 365, ""_weighed"": 302, ""_tests"": 1194, ""_refused_drum"": 16, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",613
+vcbm,2,2250000,0.2871,0.2760,"{""success"": 231, ""_probed"": 365, ""_weighed"": 302, ""_tests"": 1193, ""_refused_drum"": 16, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",615
+vcbm,2,2500000,0.2729,0.2666,"{""success"": 228, ""_probed"": 354, ""_weighed"": 323, ""_tests"": 1196, ""_refused_drum"": 12, ""handover"": 159, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",616
+vcbm,2,2750000,0.2921,0.2808,"{""success"": 231, ""_probed"": 365, ""_weighed"": 302, ""_tests"": 1089, ""_refused_drum"": 19, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",616
+vcbm,2,3000000,0.2925,0.2813,"{""success"": 231, ""_probed"": 365, ""_weighed"": 302, ""_tests"": 1078, ""_refused_drum"": 19, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",618
+vcbm,3,20000,0.2300,0.2380,"{""success"": 221, ""_probed"": 321, ""_weighed"": 310, ""_tests"": 1537, ""_refused_drum"": 12, ""handover"": 166, ""misroute"": 3, ""hazard"": 1, ""success+frag"": 9}",455
+vcbm,3,100000,0.2312,0.2511,"{""success"": 221, ""_probed"": 321, ""_weighed"": 314, ""_tests"": 1537, ""_refused_drum"": 11, ""handover"": 167, ""hazard"": 1, ""success+frag"": 9, ""misroute"": 2}",479
+vcbm,3,500000,0.2530,0.2670,"{""success"": 223, ""_probed"": 321, ""_weighed"": 314, ""_tests"": 1352, ""_refused_drum"": 10, ""handover"": 165, ""hazard"": 1, ""success+frag"": 9, ""misroute"": 2}",522
+vcbm,3,750000,0.2200,0.2191,"{""success"": 214, ""_probed"": 358, ""_weighed"": 322, ""_tests"": 1425, ""_refused_drum"": 26, ""handover"": 173, ""hazard"": 1, ""success+frag"": 9, ""misroute"": 3}",554
+vcbm,3,1000000,0.2872,0.2311,"{""success"": 229, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1446, ""_refused_drum"": 14, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 4}",602
+vcbm,3,1250000,0.2625,0.2678,"{""success"": 233, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1483, ""_refused_drum"": 17, ""handover"": 154, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",609
+vcbm,3,1500000,0.2873,0.2703,"{""success"": 233, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1434, ""_refused_drum"": 17, ""handover"": 154, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",617
+vcbm,3,1750000,0.2875,0.2706,"{""success"": 233, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1430, ""_refused_drum"": 16, ""handover"": 154, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",621
+vcbm,3,2000000,0.2720,0.2655,"{""success"": 233, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1522, ""_refused_drum"": 20, ""handover"": 154, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",623
+vcbm,3,2250000,0.2776,0.2709,"{""success"": 233, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1414, ""_refused_drum"": 20, ""handover"": 154, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",624
+vcbm,3,2500000,0.2811,0.2645,"{""success"": 231, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1417, ""_refused_drum"": 18, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",625
+vcbm,3,2750000,0.2891,0.2713,"{""success"": 231, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1281, ""_refused_drum"": 18, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",628
+vcbm,3,3000000,0.2989,0.2781,"{""success"": 233, ""_probed"": 368, ""_weighed"": 332, ""_tests"": 1278, ""_refused_drum"": 17, ""handover"": 154, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",631
+vcbm,4,20000,0.1816,0.1884,"{""success"": 213, ""_probed"": 318, ""_weighed"": 320, ""_tests"": 1519, ""_refused_drum"": 14, ""handover"": 173, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 3}",562
+vcbm,4,100000,0.2585,0.2376,"{""success"": 229, ""_probed"": 334, ""_weighed"": 320, ""_tests"": 1576, ""_refused_drum"": 14, ""handover"": 157, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 3}",598
+vcbm,4,500000,0.2650,0.2571,"{""success"": 229, ""_probed"": 331, ""_weighed"": 320, ""_tests"": 1445, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",624
+vcbm,4,750000,0.2639,0.2557,"{""success"": 229, ""_probed"": 331, ""_weighed"": 320, ""_tests"": 1473, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",630
+vcbm,4,1000000,0.2579,0.2498,"{""success"": 229, ""_probed"": 331, ""_weighed"": 320, ""_tests"": 1593, ""_refused_drum"": 13, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",633
+vcbm,4,1250000,0.2705,0.2626,"{""success"": 229, ""_probed"": 331, ""_weighed"": 320, ""_tests"": 1335, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",639
+vcbm,4,1500000,0.2502,0.2673,"{""success"": 231, ""_probed"": 331, ""_weighed"": 320, ""_tests"": 1371, ""_refused_drum"": 14, ""handover"": 156, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",643
+vcbm,4,1750000,0.2420,0.2644,"{""success"": 229, ""_probed"": 331, ""_weighed"": 320, ""_tests"": 1299, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",645
+vcbm,4,2000000,0.2460,0.2677,"{""success"": 229, ""_probed"": 331, ""_weighed"": 320, ""_tests"": 1233, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",649
+vcbm,4,2250000,0.2455,0.2648,"{""success"": 229, ""_probed"": 347, ""_weighed"": 335, ""_tests"": 1291, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",659
+vcbm,4,2500000,0.2496,0.2684,"{""success"": 229, ""_probed"": 347, ""_weighed"": 335, ""_tests"": 1220, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",663
+vcbm,4,2750000,0.2457,0.2652,"{""success"": 229, ""_probed"": 347, ""_weighed"": 335, ""_tests"": 1284, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",670
+vcbm,4,3000000,0.2536,0.2720,"{""success"": 229, ""_probed"": 347, ""_weighed"": 335, ""_tests"": 1148, ""_refused_drum"": 14, ""handover"": 158, ""hazard"": 2, ""success+frag"": 9, ""misroute"": 2}",671

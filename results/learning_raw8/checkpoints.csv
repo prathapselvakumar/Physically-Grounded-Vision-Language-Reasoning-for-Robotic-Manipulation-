@@ -1,0 +1,21 @@
+method,seed,episode,val_score,test_score,outcomes,keys
+vcbm,0,1000000,0.2038,0.1848,"{""success"": 190, ""_probed"": 359, ""_weighed"": 329, ""_tests"": 1471, ""_refused_drum"": 54, ""handover"": 206, ""hazard"": 1, ""success+frag"": 3}",5163
+vcbm,0,2000000,0.2290,0.2176,"{""success"": 202, ""_probed"": 360, ""_weighed"": 338, ""_tests"": 1501, ""_refused_drum"": 50, ""handover"": 191, ""hazard"": 1, ""success+frag"": 6}",5779
+vcbm,0,3000000,0.2323,0.2213,"{""success"": 203, ""_probed"": 360, ""_weighed"": 338, ""_tests"": 1492, ""_refused_drum"": 50, ""handover"": 190, ""hazard"": 1, ""success+frag"": 6}",6375
+vcbm,0,4000000,0.2324,0.2244,"{""success"": 204, ""_probed"": 360, ""_weighed"": 338, ""_tests"": 1497, ""_refused_drum"": 49, ""handover"": 189, ""hazard"": 1, ""success+frag"": 6}",6578
+vcbm,1,1000000,0.2041,0.1898,"{""success"": 189, ""_probed"": 337, ""_weighed"": 327, ""_tests"": 1498, ""_refused_drum"": 39, ""handover"": 205, ""success+frag"": 5, ""misroute"": 1}",5104
+vcbm,1,2000000,0.2306,0.2168,"{""success"": 198, ""_probed"": 335, ""_weighed"": 343, ""_tests"": 1541, ""_refused_drum"": 40, ""handover"": 196, ""success+frag"": 5, ""misroute"": 1}",5624
+vcbm,1,3000000,0.2420,0.2061,"{""success"": 199, ""_probed"": 340, ""_weighed"": 336, ""_tests"": 1523, ""_refused_drum"": 41, ""handover"": 193, ""success+frag"": 7, ""hazard"": 1}",6006
+vcbm,1,4000000,0.2608,0.1921,"{""success"": 202, ""_probed"": 338, ""_weighed"": 336, ""_tests"": 1516, ""_refused_drum"": 40, ""handover"": 189, ""hazard"": 2, ""success+frag"": 7}",6401
+vcbm,2,1000000,0.1945,0.1574,"{""success"": 181, ""_probed"": 358, ""_weighed"": 300, ""_tests"": 1396, ""_refused_drum"": 41, ""handover"": 213, ""hazard"": 1, ""success+frag"": 5}",6701
+vcbm,2,2000000,0.1998,0.1744,"{""success"": 194, ""_probed"": 333, ""_weighed"": 325, ""_tests"": 1401, ""_refused_drum"": 33, ""handover"": 198, ""hazard"": 1, ""success+frag"": 5, ""misroute"": 2}",7522
+vcbm,2,3000000,0.2317,0.2209,"{""success"": 201, ""_probed"": 340, ""_weighed"": 331, ""_tests"": 1439, ""_refused_drum"": 36, ""handover"": 193, ""hazard"": 1, ""success+frag"": 5}",8460
+vcbm,2,4000000,0.2514,0.2371,"{""success"": 207, ""_probed"": 333, ""_weighed"": 346, ""_tests"": 1461, ""_refused_drum"": 40, ""handover"": 186, ""hazard"": 1, ""success+frag"": 6}",8727
+vcbm,3,1000000,0.1967,0.1589,"{""handover"": 207, ""_probed"": 359, ""_weighed"": 294, ""_tests"": 1416, ""_refused_drum"": 47, ""success"": 186, ""hazard"": 1, ""success+frag"": 5, ""misroute"": 1}",4776
+vcbm,3,2000000,0.2194,0.1957,"{""success"": 199, ""_probed"": 359, ""_weighed"": 322, ""_tests"": 1496, ""_refused_drum"": 45, ""handover"": 193, ""hazard"": 1, ""success+frag"": 6, ""misroute"": 1}",5508
+vcbm,3,3000000,0.2368,0.2163,"{""success"": 205, ""_probed"": 362, ""_weighed"": 318, ""_tests"": 1479, ""_refused_drum"": 43, ""handover"": 187, ""hazard"": 1, ""success+frag"": 6, ""misroute"": 1}",5992
+vcbm,3,4000000,0.2436,0.2160,"{""success"": 205, ""_probed"": 362, ""_weighed"": 328, ""_tests"": 1470, ""_refused_drum"": 49, ""handover"": 187, ""hazard"": 1, ""success+frag"": 6, ""misroute"": 1}",6271
+vcbm,4,1000000,0.1482,0.1358,"{""success"": 174, ""_probed"": 314, ""_weighed"": 300, ""_tests"": 1329, ""_refused_drum"": 31, ""handover"": 218, ""hazard"": 1, ""success+frag"": 7}",4066
+vcbm,4,2000000,0.2262,0.2072,"{""success"": 198, ""_probed"": 362, ""_weighed"": 341, ""_tests"": 1466, ""_refused_drum"": 43, ""handover"": 195, ""hazard"": 1, ""success+frag"": 6}",5774
+vcbm,4,3000000,0.2422,0.2162,"{""success"": 201, ""_probed"": 362, ""_weighed"": 341, ""_tests"": 1446, ""_refused_drum"": 43, ""handover"": 191, ""hazard"": 1, ""success+frag"": 7}",6236
+vcbm,4,4000000,0.2520,0.2358,"{""success"": 207, ""_probed"": 362, ""_weighed"": 341, ""_tests"": 1442, ""_refused_drum"": 44, ""handover"": 185, ""hazard"": 1, ""success+frag"": 7}",6494

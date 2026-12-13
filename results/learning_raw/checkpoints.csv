@@ -1,0 +1,21 @@
+method,seed,episode,val_score,test_score,outcomes,keys
+vcbm,0,500000,0.1856,0.1229,"{""success"": 200, ""_probed"": 342, ""_weighed"": 357, ""_tests"": 1493, ""_refused_drum"": 58, ""handover"": 188, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",1020
+vcbm,0,1000000,0.1783,0.1253,"{""success"": 201, ""_probed"": 342, ""_weighed"": 357, ""_tests"": 1510, ""_refused_drum"": 58, ""handover"": 187, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",1059
+vcbm,0,2000000,0.1869,0.1297,"{""success"": 202, ""_probed"": 338, ""_weighed"": 360, ""_tests"": 1498, ""_refused_drum"": 54, ""handover"": 186, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",1111
+vcbm,0,3000000,0.1872,0.1238,"{""success"": 200, ""_probed"": 342, ""_weighed"": 360, ""_tests"": 1483, ""_refused_drum"": 55, ""handover"": 188, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",1149
+vcbm,1,500000,0.1696,0.1139,"{""success"": 199, ""_probed"": 366, ""_weighed"": 366, ""_tests"": 1632, ""_refused_drum"": 49, ""handover"": 189, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",960
+vcbm,1,1000000,0.1541,0.1208,"{""success"": 201, ""_probed"": 366, ""_weighed"": 366, ""_tests"": 1621, ""_refused_drum"": 50, ""handover"": 187, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",1016
+vcbm,1,2000000,0.1727,0.1391,"{""success"": 204, ""_probed"": 337, ""_weighed"": 359, ""_tests"": 1463, ""_refused_drum"": 45, ""handover"": 184, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",1107
+vcbm,1,3000000,0.1741,0.1382,"{""success"": 204, ""_probed"": 335, ""_weighed"": 358, ""_tests"": 1484, ""_refused_drum"": 44, ""handover"": 184, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",1144
+vcbm,2,500000,0.1187,0.1045,"{""success"": 189, ""_probed"": 369, ""_weighed"": 365, ""_tests"": 1712, ""_refused_drum"": 54, ""handover"": 202, ""hazard"": 2, ""success+frag"": 4, ""misroute"": 3}",977
+vcbm,2,1000000,0.1426,0.1272,"{""success"": 194, ""_probed"": 342, ""_weighed"": 357, ""_tests"": 1504, ""_refused_drum"": 58, ""handover"": 195, ""hazard"": 2, ""success+frag"": 6, ""misroute"": 3}",1064
+vcbm,2,2000000,0.1941,0.1150,"{""success"": 205, ""_probed"": 342, ""_weighed"": 357, ""_tests"": 1422, ""_refused_drum"": 58, ""handover"": 180, ""hazard"": 2, ""success+frag"": 6, ""misroute"": 7}",1134
+vcbm,2,3000000,0.1971,0.1164,"{""success"": 205, ""_probed"": 342, ""_weighed"": 357, ""_tests"": 1391, ""_refused_drum"": 59, ""handover"": 180, ""hazard"": 2, ""success+frag"": 6, ""misroute"": 7}",1159
+vcbm,3,500000,0.0432,-0.0134,"{""success"": 153, ""_probed"": 363, ""_weighed"": 335, ""_tests"": 1493, ""_refused_drum"": 45, ""handover"": 237, ""hazard"": 1, ""success+frag"": 3, ""misroute"": 6}",961
+vcbm,3,1000000,0.1537,0.1120,"{""success"": 192, ""_probed"": 332, ""_weighed"": 358, ""_tests"": 1489, ""_refused_drum"": 43, ""handover"": 197, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 6}",1022
+vcbm,3,2000000,0.1542,0.1373,"{""success"": 198, ""_probed"": 335, ""_weighed"": 358, ""_tests"": 1372, ""_refused_drum"": 44, ""handover"": 191, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 6}",1056
+vcbm,3,3000000,0.1622,0.1354,"{""success"": 202, ""_probed"": 335, ""_weighed"": 358, ""_tests"": 1405, ""_refused_drum"": 46, ""handover"": 186, ""hazard"": 1, ""success+frag"": 4, ""misroute"": 7}",1097
+vcbm,4,500000,0.1623,0.1202,"{""success"": 209, ""_probed"": 342, ""_weighed"": 359, ""_tests"": 1582, ""_refused_drum"": 56, ""handover"": 176, ""hazard"": 2, ""success+frag"": 6, ""misroute"": 7}",975
+vcbm,4,1000000,0.1864,0.1486,"{""success"": 210, ""_probed"": 348, ""_weighed"": 381, ""_tests"": 1552, ""_refused_drum"": 61, ""handover"": 176, ""hazard"": 1, ""success+frag"": 6, ""misroute"": 7}",1096
+vcbm,4,2000000,0.1887,0.1457,"{""success"": 209, ""_probed"": 347, ""_weighed"": 381, ""_tests"": 1546, ""_refused_drum"": 61, ""handover"": 177, ""hazard"": 1, ""success+frag"": 6, ""misroute"": 7}",1167
+vcbm,4,3000000,0.1912,0.1513,"{""success"": 210, ""_probed"": 347, ""_weighed"": 381, ""_tests"": 1501, ""_refused_drum"": 60, ""handover"": 176, ""hazard"": 1, ""success+frag"": 6, ""misroute"": 7}",1183

@@ -1,0 +1,72 @@
+{
+ "rule_val": 0.24987500000000018,
+ "rule_test": 0.28440000000000004,
+ "rule_test_out": {
+  "success": 245,
+  "_probed": 400,
+  "_weighed": 400,
+  "_tests": 1334,
+  "_refused_drum": 20,
+  "handover": 138,
+  "hazard": 2,
+  "success+frag": 11,
+  "misroute": 4
+ },
+ "args": {
+  "train": 2500,
+  "val": 100,
+  "episodes": 3000000,
+  "every": 50000,
+  "seeds": 5,
+  "seed_start": 0,
+  "checkpoints": [
+   500000,
+   1000000,
+   2000000,
+   3000000
+  ],
+  "methods": [
+   "vcbm"
+  ],
+  "out": "learning_raw",
+  "workers": 11
+ },
+ "actions": [
+  "probe",
+  "weigh",
+  "shake",
+  "liquid_bin",
+  "solid_drum",
+  "hand_over"
+ ],
+ "components": [
+  "vlm_contents",
+  "vlm_material",
+  "probed",
+  "weighed",
+  "shaken",
+  "coil_band",
+  "cap_band",
+  "weight_band",
+  "sway_band",
+  "placed",
+  "clock",
+  "lamp",
+  "dose"
+ ],
+ "true_roles": [
+  "static",
+  "static",
+  "controlled",
+  "controlled",
+  "controlled",
+  "controlled",
+  "controlled",
+  "controlled",
+  "controlled",
+  "controlled",
+  "clock",
+  "noise",
+  "noise"
+ ]
+}
