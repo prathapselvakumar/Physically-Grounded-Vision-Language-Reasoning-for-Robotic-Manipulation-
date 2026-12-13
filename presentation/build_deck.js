@@ -19,8 +19,9 @@ const IMG = {
 };
 const S = JSON.parse(fs.readFileSync(path.join(RES, "summary.json"), "utf8"));
 const A = S.agents;
-const p1 = (x) => (Math.round(x * 1000) / 10).toFixed(1) + "%";
+const p1 = (x) => String(Math.round(x * 10000) / 100) + "%"; // 1.25% stays 1.25%, as in the README
 const pct = (x) => Math.round(x * 100);
+const pv = (x) => (x < 0.001 ? "< 0.001" : x < 0.01 ? x.toFixed(3) : x.toFixed(2));
 
 const THEME = {
   name: "Glovebox",
@@ -77,7 +78,7 @@ async function icon(Comp, color, size = 256) {
   const head = (t) => ({ text: t, options: { bold: true, color: HEX.lt1, fill: { color: HEX.dk2 } } });
   const table = (slide, rows, o) => slide.addTable(rows, Object.assign({ fontSize: 14, fontFace: THEME.bodyFontFace, color: HEX.dk1, border: { type: "solid", pt: 0.75, color: "D5DCE2" }, valign: "middle", margin: [0.05, 0.1, 0.05, 0.1] }, o));
   const OUTS = [["Correct bin", ["success"], "257DE0"], ["Handed to operator", ["handover"], "C3C9CE"], ["Dry waste in liquid bin", ["misroute"], "F2A600"],
-    ["Liquid in solid drum", ["hazard"], "EC4647"], ["Dropped or breached", ["lost", "breached"], "A594F5"], ["Wrong container", ["wrong_target"], "00B894"]];
+    ["Liquid in solid drum", ["hazard"], "EC4647"], ["Dropped or breached", ["lost", "breached"], "A594F5"], ["Wrong container", ["wrong_target"], "00B894"], ["Not lifted", ["not_lifted"], "9C8A76"]];
   const stacked = (slide, labels, blocks, o) => slide.addChart(pres.charts.BAR, OUTS.map(([name, ks]) => ({ name, labels, values: blocks.map((bl) => Math.round(1000 * ks.reduce((t, k) => t + bl[k].p, 0)) / 10) })), Object.assign({
     barDir: "bar", barGrouping: "stacked", barGapWidthPct: 40, chartColors: OUTS.map((q) => q[2]), catAxisOrientation: "maxMin", valAxisMaxVal: 100, valAxisMinVal: 0,
     showValue: true, dataLabelPosition: "ctr", dataLabelFormatCode: '[>=4]0"%";""', dataLabelColor: HEX.dk1, dataLabelFontSize: 12, dataLabelFontFace: "+mn-lt",
@@ -101,8 +102,8 @@ async function icon(Comp, color, size = 256) {
   s.addText("An AI model can name a container, but it cannot see inside", { placeholder: "title" });
   const probRows = [
     [fa.FaEye, "It judges by appearance", "Weight, strength and contents are guessed from pixels."],
-    [fa.FaCommentDots, "It can be confidently wrong", "In my test, a real model called 91 of 100 glass jars plastic or another material."],
-    [fa.FaQuestion, "Nothing decides when to trust it", "The robot needs a rule for acting, checking or asking a person."],
+    [fa.FaCommentDots, "It is often wrong", "In my test, a real model called 91 of 100 glass jars plastic or another material."],
+    [fa.FaQuestion, "It can ask, but it cannot check", "Robots that ask for help when unsure exist (KnowNo, 2023). They do not test a claim by touch."],
   ];
   for (let i = 0; i < probRows.length; i++) {
     const y = 1.6 + i * 1.55;
@@ -110,9 +111,9 @@ async function icon(Comp, color, size = 256) {
     txt(s, probRows[i][1], { x: 1.65, y: y + 0.02, w: 4.9, h: 0.4, fontSize: 20, bold: true, color: C.text2 });
     txt(s, probRows[i][2], { x: 1.65, y: y + 0.45, w: 4.9, h: 0.8, fontSize: 16 });
   }
-  s.addImage({ path: IMG.claim, x: 6.95, y: 1.45, w: 5.78, h: 4.34, objectName: "VLM claim frame", altText: "Gripper at a glass jar of powder; the caption shows the model claimed a plastic bottle of liquid" });
-  txt(s, "The model said “plastic, liquid”. It is a glass jar of dry powder.", { x: 6.95, y: 5.9, w: 5.78, h: 0.5, fontSize: 14, bold: true, color: C.text2 });
-  s.addNotes("Here is a real example. I showed a real open vision-language model an image of this scene. It said plastic, holding liquid. It is glass, holding powder. A robot that trusts that sends dry waste to the liquid bin. The images are simple renders, so a better model on real photographs may do better, but the problem stays: something has to decide when to believe it.");
+  s.addImage({ path: IMG.claim, x: 6.95, y: 1.45, w: 5.78, h: 4.34, objectName: "VLM claim frame", altText: "Gripper at a glass jar of wipes; the caption shows the model claimed a plastic bottle of liquid" });
+  txt(s, "The model said “plastic, liquid”. It is a glass jar of dry wipes.", { x: 6.95, y: 5.9, w: 5.78, h: 0.5, fontSize: 14, bold: true, color: C.text2 });
+  s.addNotes("Here is a real example. I showed a real open vision-language model an image of this scene. It said plastic, holding liquid. It is glass, holding dry wipes. A robot that trusts that sends dry waste to the liquid bin. The images are simple renders, so a better model on real photographs may do better, but the problem stays: something has to decide when to believe it. KnowNo, by Ren and colleagues in 2023, already lets a language-model robot ask for help when its planner is unsure. What I add is testing the claim physically, with a sensor that can itself be wrong.");
 
   // ============================================================ 3 Why nuclear
   s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Problem" });
@@ -173,7 +174,7 @@ async function icon(Comp, color, size = 256) {
     txt(s, tip[i][2], { x: x + 0.85, y: 1.88, w: 3.1, h: 0.9, fontSize: 14 });
   }
   s.addImage({ path: IMG.sensing, x: 0.6, y: 3.0, w: 11.9, h: 3.79, objectName: "Sensing figure", altText: "Capacitance along the wall; estimated against true fill; which contents were read as which" });
-  s.addNotes("Capacitive level sensing with a gripper already exists, for example Wang and colleagues in 2023. What is new here is using it to check an AI model's claim and decide whether to act. The sensor is one probe among several, so if it does not work in hardware the project continues with others. Everything on this slide is simulated.");
+  s.addNotes("Capacitive level sensing with a gripper already exists, for example Wang and colleagues in 2023. Here it is used to check an AI model's claim and decide whether to act. The sensor is one probe among several, so if it does not work in hardware the project continues with others. Everything on this slide is simulated.");
 
   // ============================================================ 6 Simulation
   pres.addSection({ title: "Evidence" });
@@ -185,35 +186,35 @@ async function icon(Comp, color, size = 256) {
     { text: "400 scenes: plastic, glass, steel and lead containers", options: { bullet: true, breakLine: true } },
     { text: "Hard cases: powder, 1% puddles, cracked jars, hidden metal", options: { bullet: true, breakLine: true } },
     { text: "Qwen3-VL looks at a rendered image of each scene", options: { bullet: true, breakLine: true } },
-    { text: "The robot is not told the simulated sensor errors", options: { bullet: true } },
+    { text: "Best case: robot and simulator share one sensor equation", options: { bullet: true } },
   ], { x: 6.6, y: 1.5, w: 6.1, h: 2.1, fontSize: 16, paraSpaceAfter: 6 });
   table(s, [[head("Robots compared (same scenes)"), head("What it adds")],
-    ["VLM, no feedback", "Does what the model says"], ["VLM + retry", "Looks again and grips harder"], ["VLM + touch", "Weighs; hands over if unsure"],
-    ["VLM + fingertip, no checking", "Senses contents; believes the model"], [{ text: "VLM + fingertip, checked", options: { bold: true } }, { text: "Tests the model’s claims", options: { bold: true } }]],
+    ["VLM, no feedback", "Does what the model says"], ["Checks, must act", "Senses; drum if under 50% liquid"], ["Checks, must act, strict", "Senses; drum only under 5%"],
+    ["Believes, may hand over", "Believes, but may ask for help"], [{ text: "Checks, may hand over", options: { bold: true } }, { text: "Checks, and may ask for help", options: { bold: true } }]],
     { x: 6.6, y: 3.75, w: 6.13, colW: [3.0, 3.13], rowH: 0.42 });
-  s.addNotes("The first version of this simulation was too easy, so I rebuilt it: a real model instead of a scripted one, sensor errors the robot does not know about, dry powders that weigh as much as liquids, small puddles and weak containers. The decision limits were fixed before the test scenes were run.");
+  s.addNotes("The first version of this simulation was too easy, so I rebuilt it: a real model instead of a scripted one, sensor errors, dry powders that weigh as much as liquids, small puddles and weak containers. The last four robots share the same sensors. Each pair differs in one thing only: how sure it must be before using the solid drum, whether it may hand over, and whether it believes or checks the model. Thirteen robots ran in total; these five tell the story. The robot uses design values for its sensor, but shares the simulator's equation, so this is a best case.");
 
   // ============================================================ 7 Headline results
   s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
-  s.addText("Checking made the robot much safer, but it asks for help often", { placeholder: "title" });
+  s.addText("A strict drum limit made it safe; checking beat believing", { placeholder: "title" });
   const stat = (big, label, y, color) => {
     txt(s, big, { x: 0.6, y, w: 3.6, h: 0.9, fontSize: 48, bold: true, color, fontFace: THEME.headFontFace, valign: "bottom" });
     txt(s, label, { x: 0.6, y: y + 0.95, w: 3.4, h: 0.85, fontSize: 14, color: C.text1 });
   };
-  stat(p1(A.full.unsafe.p), `unsafe endings with checking; ${p1(A.fingertip_trust.unsafe.p)} without it, ${p1(A.open_loop.unsafe.p)} with no feedback`, 1.3, C.accent2);
-  stat(p1(A.full.committed_accuracy.p), "correct bin, when it sorted the right container itself", 3.05, C.text2);
+  stat(p1(A.check_strict.unsafe.p), `unsafe with a strict drum limit; ${p1(A.check_act.unsafe.p)} without it`, 1.3, C.accent2);
+  stat(p1(A.full.unsafe.p), `unsafe when it checks the model; ${p1(A.believe.unsafe.p)} when it believes it`, 3.05, C.text2);
   stat(p1(A.full.handover.p), "handed to the operator: the cost, mostly steel and lead", 4.8, C.text2);
-  const order = [["open_loop", "VLM, no feedback"], ["retry", "VLM + retry"], ["touch_vlm", "VLM + touch"], ["fingertip_trust", "VLM + fingertip, no checking"], ["full", "VLM + fingertip, checked"]];
+  const order = [["open_loop", "VLM, no feedback"], ["check_act", "Checks, must act"], ["check_strict", "Checks, must act, strict"], ["believe", "Believes, may hand over"], ["full", "Checks, may hand over"]];
   stacked(s, order.map((o) => o[1]), order.map((o) => A[o[0]]), { x: 4.4, y: 1.3, w: 8.4, h: 5.2, objectName: "Outcomes by robot", altText: "Stacked bars of outcomes for five robots" });
-  txt(s, "400 simulated scenes per robot. Unsafe = liquid in the solid drum, dropped, lost or breached.", { x: 4.4, y: 6.55, w: 8.3, h: 0.35, fontSize: 12, color: "5B6670" });
-  s.addNotes(`Look at the last two bars. They have the same sensors and the same model answers. The only difference is checking. Unsafe endings fall from ${p1(A.fingertip_trust.unsafe.p)} to ${p1(A.full.unsafe.p)}, and no dry waste goes to the liquid bin. The cost is autonomy: it hands over two thirds of the containers. Part of the no-feedback robot's poor score is that its fixed grip cannot lift lead pots; without those, the comparison is 25.3 percent against 2.3 percent.`);
+  txt(s, `400 simulated scenes per robot. Unsafe = liquid in the solid drum, dropped, lost or breached. Checking vs believing: p = ${pv(S.paired["believe->full"].unsafe.p)}. Strict limit vs hand-over: p = ${pv(S.paired["check_strict->full"].unsafe.p)}.`, { x: 4.4, y: 6.55, w: 8.3, h: 0.35, fontSize: 12, color: "5B6670" });
+  s.addNotes(`The lower four bars have the same sensors and the same model answers. A robot that must act becomes safe once it uses the solid drum only when it is 95 percent sure there is no liquid: ${p1(A.check_act.unsafe.p)} falls to ${p1(A.check_strict.unsafe.p)}. The price is dry waste in the liquid bin, ${p1(A.check_strict.misroute.p)} of scenes. Handing over removes that, and adds little further safety, ${p1(A.full.unsafe.p)}, which is not a clear difference. Checking the model is safer than believing it, ${p1(A.full.unsafe.p)} against ${p1(A.believe.unsafe.p)}, but the believing robot sorts more, ${p1(A.believe.success.p)} against ${p1(A.full.success.p)}, because it puts more risky containers in the drum. Of the ${A.full.acted_success.n} containers it did not hand over, ${A.full.acted_success.k} were right. Part of the no-feedback robot's poor score is that its fixed grip cannot lift lead pots.`);
 
   // ============================================================ 8 By container
   s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
   s.addText("It works best on plastic and glass; metal needs another probe", { placeholder: "title" });
   const cats = ["sample_bottle", "glass_jar", "sealed_canister", "shielded_pot"];
   stacked(s, ["Plastic bottle", "Glass jar", "Steel canister", "Lead pot"], cats.map((c) => S.by_category.full[c]), { x: 0.6, y: 1.3, w: 7.7, h: 5.2, objectName: "Outcomes by container, checked robot", altText: "Outcomes of the checked robot by container type" });
-  txt(s, "VLM + fingertip, checked. 100 simulated scenes per container type.", { x: 0.6, y: 6.55, w: 7.7, h: 0.35, fontSize: 12, color: "5B6670" });
+  txt(s, "Checks the model, may hand over. 100 simulated scenes per container type.", { x: 0.6, y: 6.55, w: 7.7, h: 0.35, fontSize: 12, color: "5B6670" });
   const cardText = (y, h, t, lines) => {
     card(s, 8.6, y, 4.13, h, t + " card");
     txt(s, t, { x: 8.9, y: y + 0.18, w: 3.6, h: 0.4, fontSize: 18, bold: true, color: C.text2 });
@@ -222,39 +223,39 @@ async function icon(Comp, color, size = 256) {
   const FC = S.forced_choice;
   cardText(1.5, 2.45, "Why the fingertip matters", `Powder can weigh as much as liquid. By weight alone, the best guess was right ${pct(FC.touch.plastic_glass.p)}% of the time; with the fingertip, ${pct(FC.fingertip.plastic_glass.p)}%.`);
   cardText(4.2, 2.3, "Why metal is hard", "A metal wall blocks the electric field. The robot detects this and hands over. Ultrasound and tilting are the next probes to test.");
-  s.addNotes("On plastic and glass the checked robot sorts just over half by itself. On steel and lead it hands over nearly everything, which is the right behaviour: it knows it cannot tell. The percentages on the right are for plastic and glass, if the robot were forced to choose. Ultrasonic level measurement through metal walls has been shown by others, so it is the first alternative to test.");
+  s.addNotes("On plastic and glass the checked robot sorts about four in ten by itself. On steel and lead it hands over everything it does not damage, which is the right behaviour: it knows it cannot tell. The percentages on the right are for plastic and glass, if the robot were forced to choose. Ultrasonic level measurement through metal walls has been shown by others, so it is the first alternative to test.");
 
   // ============================================================ 9 Failures
   s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
   s.addText("What still goes wrong, and what the PhD would do about it", { placeholder: "title" });
   table(s, [[head("What went wrong"), head("How often"), head("Next step")],
-    ["The model picked the wrong container, and touch could not tell", `${A.full.wrong_target.k} of 400 scenes`, "Check the choice itself: ask again from a second view, or ask the operator"],
+    ["The model picked the wrong container", `${S.wrong_pick.n} of 400 scenes; touch noticed ${S.wrong_pick.caught}`, "Catch the rest: a second view, or ask the operator"],
     ["Adding the model lowered the share sorted correctly", `${p1(A.fingertip.success.p)} without it, ${p1(A.full.success.p)} with it`, "Better models; measure how reliable each kind of claim is"],
-    ["The robot could not read through metal", `${S.handover_full.metal} of ${S.handover_full.n} hand-overs`, "Ultrasound, tilt and slosh tests"],
-    ["Small oil residues looked like dry contents", "2 of the 3 liquid-in-drum scenes", "A probe that can see oil; tighter limits for small fills"],
+    ["The robot could not read through metal", `${S.handover_full.metal_unsure} of ${S.handover_full.n} hand-overs`, "Ultrasound, tilt and slosh tests"],
+    ["Oil looked like dry waste", "All 8 liquid-in-drum scenes of the touch-checking robots", "Calibrate the sensor; find a probe that can see oil"],
     ["Light metal fragments were missed", `${S.verify["fragment_under_0.2kg"].flagged.k} of ${S.verify["fragment_under_0.2kg"].flagged.n} found (${S.verify["fragment_0.2kg_up"].flagged.k} of ${S.verify["fragment_0.2kg_up"].flagged.n} when 0.2 kg or more)`, "Better weighing; X-ray downstream"]],
     { x: 0.6, y: 1.45, w: 12.13, colW: [4.6, 3.13, 4.4], rowH: [0.45, 0.85, 0.85, 0.85, 0.85, 0.85], fontSize: 16 });
-  s.addNotes("These are the failures I found, and they shape the research questions. The most useful surprise was that touch cannot catch a wrong choice of container. It confirms what something is, not that it is the thing you asked for.");
+  s.addNotes("These are the failures I found, and they shape the research questions. Touch noticed most wrong picks, because the container felt different from the kind that was asked for. It could not tell two identical bottles apart.");
 
   // ============================================================ 10 Example
   s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
   s.addText("One example: touch overrules the model", { placeholder: "title" });
-  s.addImage({ path: IMG.hero, x: 0.6, y: 1.5, w: 5.4, h: 4.05, objectName: "Example frame", altText: "The gripper reads a glass jar of powder" });
-  txt(s, "A glass jar of dry powder. Trusting the model sends it to the liquid bin; checking sends it to the right one.", { x: 0.6, y: 5.75, w: 5.4, h: 0.8, fontSize: 14 });
+  s.addImage({ path: IMG.hero, x: 0.6, y: 1.5, w: 5.4, h: 4.05, objectName: "Example frame", altText: "The gripper reads a glass jar of wipes" });
+  txt(s, "A glass jar of dry wipes. Believing the model sends it to the liquid bin; checking sends it to the right one.", { x: 0.6, y: 5.75, w: 5.4, h: 0.8, fontSize: 14 });
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 6.4, y: 1.5, w: 6.33, h: 4.9, rectRadius: 0.12, fill: { color: C.text2 }, line: { type: "none" }, objectName: "Evidence panel" });
-  const ev = [["The model says", "Plastic, holds liquid"], ["The fingertip reads", "Powder, 72% full; 6% chance of liquid"], ["The scale reads", "0.78 kg: a glass jar of powder, not a plastic bottle"], ["The robot decides", "Under 1% chance of liquid: solid-waste drum"]];
+  const ev = [["The model says", "Plastic, holds liquid"], ["The fingertip reads", "Wipes, about 63% full; 1% chance of liquid"], ["The scale reads", "0.33 kg: a glass jar, not a plastic bottle"], ["The robot decides", "1% chance of liquid: solid-waste drum"]];
   ev.forEach(([k, v], i) => {
     const y = 1.8 + i * 1.12;
     txt(s, k, { x: 6.8, y, w: 5.6, h: 0.35, fontSize: 14, color: C.accent1, bold: true });
     txt(s, v, { x: 6.8, y: y + 0.38, w: 5.6, h: 0.5, fontSize: 18, color: C.background1 });
   });
-  s.addNotes("This is the same scene as slide 2. The fingertip alone leaves a 6 percent chance of liquid, just over the limit. Adding the weight settles it: the weight fits a glass jar full of powder, and the model's claim that it is a plastic bottle of liquid is rejected.");
+  s.addNotes("This is the same scene as slide 2. The fingertip reads dry wipes and finds about a 1 percent chance of liquid. The weight fits a glass jar rather than a plastic bottle, so the model's claim is rejected. The jar really holds wipes and is 58 percent full. This is one example, chosen because the robot succeeds; most scenes end in a hand-over.");
 
   // ============================================================ 10b Side-by-side GIFs
   s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
   s.addText("Same jar, two robots: believing the model or checking it", { placeholder: "title" });
-  const gifs = [["open_loop", "Believes the model", "Dry powder goes in the liquid bin: wrong", HEX.accent5, "Animation: the robot follows the model and puts a jar of dry powder in the blue liquid bin"],
-    ["full", "Checks by touch", "Dry powder goes in the solid-waste drum: correct", HEX.accent4, "Animation: the robot reads and weighs the jar, then puts it in the yellow solid-waste drum"]];
+  const gifs = [["open_loop", "Believes the model", "Dry waste goes in the liquid bin: wrong", HEX.accent5, "Animation: the robot follows the model and puts a jar of dry wipes in the blue liquid bin"],
+    ["full", "Checks by touch", "Dry waste goes in the solid-waste drum: correct", HEX.accent4, "Animation: the robot reads and weighs the jar, then puts it in the yellow solid-waste drum"]];
   gifs.forEach(([file, head1, sub, col, alt], i) => {
     const x = 0.6 + i * 6.23;
     s.addImage({ path: path.join(RES, `demo_main/${file}.gif`), x, y: 1.35, w: 5.9, h: 4.425, objectName: head1 + " animation", altText: alt });
@@ -262,7 +263,50 @@ async function icon(Comp, color, size = 256) {
     txt(s, head1, { x: x + 0.42, y: 5.93, w: 5.4, h: 0.4, fontSize: 18, bold: true, color: C.text2 });
     txt(s, sub, { x: x + 0.42, y: 6.36, w: 5.4, h: 0.4, fontSize: 15 });
   });
-  s.addNotes("Both animations show the same scene and play in slide show mode. On the left, the robot believes the model, which said the jar is plastic and holds liquid, so it goes in the liquid bin. On the right, the robot reads and weighs the jar first and puts it in the right place. Checking takes longer: about 22 seconds in the simulation. Let the right-hand animation finish.");
+  s.addNotes("Both animations show the same scene and play in slide show mode. On the left, the robot believes the model, which said the jar is plastic and holds liquid, so it goes in the liquid bin. On the right, the robot reads and weighs the jar first and puts it in the right place. Checking takes longer: about 23 seconds in the simulation. Let the right-hand animation finish.");
+
+  // ============================================================ 10c Learning the rule (VCBM)
+  const K = JSON.parse(fs.readFileSync(path.join(RES, "scenario_known/summary.json"), "utf8"));
+  const V = Object.values(K.vcbm["5000000"]), R = K.rule, nV = V.length;
+  const span = (k, unit = "") => { const a = Math.min(...V.map((v) => v[k])), b = Math.max(...V.map((v) => v[k])); return (a === b ? `${a}` : `${a}–${b}`) + unit; };
+  const sc = (x) => x.toFixed(3).replace("-", "−");
+  s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+  s.addText("The robot can also learn these decisions itself", { placeholder: "title" });
+  const learn = [
+    [fa.FaFlagCheckered, "Scored only at the end", "Each practice run gets one score, after the container is placed or handed over."],
+    [fa.FaBookmark, "Credit goes to the steps that matter", "VCBM works out which choices changed the result and ignores the rest."],
+    [fa.FaLock, "Safety stays fixed", "No drum above 5% chance of liquid; a weight that does not fit means hand over."],
+  ];
+  for (let i = 0; i < learn.length; i++) {
+    const y = 1.5 + i * 1.5;
+    await iconCircle(s, learn[i][0], 0.6, y, 0.8, learn[i][1]);
+    txt(s, learn[i][1], { x: 1.65, y: y + 0.02, w: 4.4, h: 0.4, fontSize: 18, bold: true, color: C.text2 });
+    txt(s, learn[i][2], { x: 1.65, y: y + 0.45, w: 4.4, h: 0.8, fontSize: 15 });
+  }
+  const b = (t) => ({ text: t, options: { bold: true } });
+  table(s, [[head("400 unseen scenes"), head("Rule written by hand"), head(`Learned with VCBM (${nV} seeds)`)],
+    ["Sorted correctly", `${R.sorted}`, span("sorted")],
+    ["Unsafe endings", `${R.unsafe}`, span("unsafe") + " (same scenes)"],
+    ["Hidden fragments handed over", `${R.fragments_handed_over} of ${R.fragments}`, b(`${span("fragments_handed_over")} of ${R.fragments}`)],
+    ["Dry waste in liquid bin", `${R.dry_in_liquid_bin}`, b(span("dry_in_liquid_bin"))],
+    ["Wrong container moved", b(`${R.wrong_container}`), span("wrong_container")],
+    ["Time per scene", `${R.time} s`, b(span("time", " s"))],
+    ["Who wrote the rules", "An expert", b("Learned from the score")]],
+    { x: 6.4, y: 1.5, w: 6.33, colW: [2.55, 1.6, 2.18], rowH: 0.47, fontSize: 14 });
+  txt(s, "Same safety and sorting as the hand-written rule, about 8% faster, and nobody wrote its rules.", { x: 6.4, y: 5.7, w: 6.33, h: 0.7, fontSize: 18, italic: true, color: C.text2, fontFace: THEME.headFontFace });
+  txt(s, "The same 400 test scenes as the earlier slides. 5 million practice runs per seed. Known substances only.", { x: 0.6, y: 6.55, w: 12.1, h: 0.35, fontSize: 12, color: "5B6670" });
+  s.addNotes(`So far I wrote the robot's decisions by hand. Here the robot learns them, using Visual Causal-chain Bookmarking, a credit-assignment method from my Master's research. It practises on simulated containers and gets one score at the end of each run. VCBM works out which of its choices actually changed that score, and ignores steps that did not. The two safety checks are fixed and are not learned. On 400 unseen scenes, all ${nV} learned robots match the hand-written rule: the same 5 unsafe scenes, ${span("sorted")} sorted against ${R.sorted}, every hidden fragment handed over, and about 1.4 seconds faster per scene because they skip tests that would not change the decision. It does not sort more than the rule; the gain is speed and not needing an expert to write the rule. Every container held one of the seven substances it trained on; an unknown substance is untested.`);
+
+  // ============================================================ 10d Learning converges
+  s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+  s.addText("Ten seeds settle on the same behaviour", { placeholder: "title" });
+  s.addImage({ path: path.join(RES, "figures/fig_learning_long.png"), x: 0.6, y: 1.3, w: 12.13, h: 4.69, objectName: "Learning curves", altText: "Left: score while learning, VCBM reaches the written rule while uniform credit stays far below. Right: containers sorted in the physics simulation rise from 0 to 84 at the start to 83 or 84 for every seed" });
+  txt(s, [
+    { text: `VCBM: ${sc(K.task_score.vcbm[0])} to ${sc(K.task_score.vcbm[1])} after training (rule ${sc(K.task_score.rule)}). `, options: { bold: true, color: HEX.accent2 } },
+    { text: `Spreading credit evenly over every step: ${sc(K.task_score.uniform[1])} to ${sc(K.task_score.uniform[0])}, never near the rule.`, options: {} },
+  ], { x: 0.6, y: 6.08, w: 12.1, h: 0.4, fontSize: 15 });
+  txt(s, `Right: the first 5 seeds. A second run of 5 new seeds also ended at ${span("sorted")} sorted, ${span("unsafe")} unsafe. Not yet tested: substances it never trained on, and real hardware.`, { x: 0.6, y: 6.5, w: 12.1, h: 0.35, fontSize: 13, italic: true, color: "5B6670" });
+  s.addNotes("Left: the score during training. Blue is VCBM, one line per seed; orange is the simpler approach that gives every step equal credit. VCBM reaches the written rule within a few hundred thousand runs; the simpler approach never does. Right: each learned policy tested in the full physics simulation. Early on, some seeds hand almost everything over. By five million runs, all ten seeds, from two separate runs, sort 83 or 84 containers with the same safety. A few near-tied choices still swap, but the behaviour has settled. The claim covers the seven known substances only; how it treats an unknown substance is a first thing to test in the PhD.");
 
   // ============================================================ 11 RQs and plan
   pres.addSection({ title: "Plan" });
@@ -341,14 +385,14 @@ async function icon(Comp, color, size = 256) {
   s.addText("Touch to trust", { placeholder: "title" });
   txt(s, "The model makes a claim. Touch tests it. The robot acts, or asks.", { x: 0.7, y: 4.0, w: 6.4, h: 1.0, fontSize: 24, color: C.background1, fontFace: THEME.headFontFace, italic: true });
   txt(s, "Thank you. Questions welcome.", { x: 0.7, y: 5.4, w: 6.2, h: 0.5, fontSize: 18, bold: true, color: C.accent1 });
-  [[`${p1(A.fingertip_trust.unsafe.p)} → ${p1(A.full.unsafe.p)}`, "unsafe endings, without and with checking"],
-    [p1(A.full.committed_accuracy.p), "correct bin when it sorts the right container"],
+  [[`${p1(A.check_act.unsafe.p)} → ${p1(A.check_strict.unsafe.p)}`, "unsafe, once the drum needs 95% certainty"],
+    [`${p1(A.believe.unsafe.p)} → ${p1(A.full.unsafe.p)}`, "unsafe, once it checks the model, not believes it"],
     [p1(A.full.handover.p), "handed over: what the PhD must bring down"]].forEach(([big, lab], i) => {
     const y = 1.5 + i * 1.6;
     txt(s, big, { x: 8.0, y, w: 4.8, h: 0.8, fontSize: 40, bold: true, color: C.background1, fontFace: THEME.headFontFace });
     txt(s, lab, { x: 8.0, y: y + 0.8, w: 4.8, h: 0.5, fontSize: 16, color: C.accent6 });
   });
-  s.addNotes("To close: checking the model by touch made the simulated robot much safer, at the cost of asking for help often. The PhD is about making it ask less without making it less safe. The code, data and full proposal are available.");
+  s.addNotes("To close: a strict limit for the solid drum made the simulated robot safe, handing over kept dry waste out of the liquid bin, and checking the model by touch was safer than believing it. It still asks for help too often: about three containers in four. The PhD is about making it ask less without making it less safe. The code, data and full proposal are available.");
 
   const out = path.join(__dirname, "Touch_to_Trust_PhD_Proposal.pptx");
   await pres.writeFile({ fileName: out });
