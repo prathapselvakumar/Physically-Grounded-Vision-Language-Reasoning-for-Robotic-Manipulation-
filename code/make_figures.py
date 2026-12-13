@@ -22,7 +22,16 @@ INK, SUB, GRID = "#191919", "#666666", "#e6e6e6"
 LABEL = {"always_liquid": "Always liquid bin", "open_loop": "VLM, no feedback", "retry": "VLM + retry", "touch": "Touch only",
          "touch_vlm": "VLM + touch", "fingertip": "Touch + fingertip", "believe_act": "Believes, must act (50%)",
          "check_act": "Checks, must act (50%)", "check_strict": "Checks, must act (5%)", "believe": "Believes, may hand over",
-         "target_only": "VLM picks only, may hand over", "full": "Checks, may hand over", "vcbm": "Learned with VCBM"}
+         "target_only": "VLM picks only, may hand over", "full": "Checks, may hand over", "vcbm": "Learned with VCBM",
+         "full_slosh": "Checks + shake, may hand over", "vcbm_slosh": "Learned with VCBM + shake",
+         "vcbm_raw": "VCBM learns the senses (4 bands)", "vcbm_raw8": "VCBM learns the senses (8 bands)"}
+# robots run separately on the same 400 scenes, each in its own file
+EXTRA = {"slosh.csv": ("full_slosh", "vcbm_slosh"), "raw.csv": ("vcbm_raw",), "raw8.csv": ("vcbm_raw8",)}
+
+
+def extra_rows():
+    return [r for f, names in EXTRA.items() if os.path.exists(os.path.join(RESULTS, f))
+            for r in load(f) if r["agent"] in names]
 PARTS = {"Correct bin": (("success",), "#2a78d6"), "Handed to operator": (("handover",), "#c3c2b7"),
          "Dry waste in liquid bin": (("misroute",), "#eda100"), "Liquid in solid drum": (("hazard",), "#e34948"),
          "Dropped or breached": (("lost", "breached"), "#4a3aa7"), "Wrong container": (("wrong_target",), "#1baf7a"),
@@ -55,11 +64,14 @@ def legend(fig, y):
 
 
 def fig_outcomes(rows):
-    fig, ax = plt.subplots(figsize=(8.8, 4.6))
-    stacked(ax, [[r for r in rows if r["agent"] == a] for a in LABEL])
-    ax.set_yticks(range(len(LABEL)), LABEL.values(), color=INK)
+    rows = rows + extra_rows()
+    show = [a for a in LABEL if any(r["agent"] == a for r in rows)]
+    n = len([r for r in rows if r["agent"] == show[0]])
+    fig, ax = plt.subplots(figsize=(8.8, 1.2 + 0.26 * len(show)))
+    stacked(ax, [[r for r in rows if r["agent"] == a] for a in show])
+    ax.set_yticks(range(len(show)), [LABEL[a] for a in show], color=INK)
     ax.set_xlabel("Share of scenes (%)")
-    fig.suptitle(f"What happened to the container, by robot ({len(rows) // len(LABEL)} simulated scenes each)", x=0.01, ha="left", fontsize=10.5, color=INK)
+    fig.suptitle(f"What happened to the container, by robot ({n} simulated scenes each)", x=0.01, ha="left", fontsize=10.5, color=INK)
     legend(fig, 0.94)
     fig.tight_layout(rect=(0, 0, 1, 0.91))
     fig.savefig(os.path.join(FIG, "fig_outcomes.png"), dpi=200)
@@ -156,6 +168,28 @@ def fig_sweep():
     plt.close(fig)
 
 
+def fig_slosh():
+    """The slosh test: the same 400 scenes, with and without shaking the container (results/slosh.csv)."""
+    rows = load("slosh.csv") + [r for r in extra_rows() if r["agent"] in ("vcbm_raw", "vcbm_raw8")]
+    show = {"full": "Rule, no shake", "full_slosh": "Rule + shake", "vcbm_slosh": "VCBM + shake",
+            "vcbm_raw": "VCBM senses, 4 bands", "vcbm_raw8": "VCBM senses, 8 bands"}
+    show = {a: v for a, v in show.items() if any(r["agent"] == a for r in rows)}
+    panels = {"all": "All containers", **CATS}
+    fig, axs = plt.subplots(1, 5, figsize=(12.5, 2.5 + 0.3 * len(show)), sharey=True)
+    for ax, (c, lab) in zip(axs, panels.items()):
+        stacked(ax, [[r for r in rows if r["agent"] == a and c in ("all", r["category"])] for a in show])
+        n = sum(1 for r in rows if r["agent"] == "full" and c in ("all", r["category"]))
+        ax.set_title(f"{lab} ({n})", loc="left", fontsize=9.5, color=INK)
+        ax.set_xlabel("Share of scenes (%)")
+    axs[0].set_yticks(range(len(show)), show.values(), color=INK)
+    fig.suptitle("Shaking the lifted container: what happened, by container type (same simulated scenes for each robot)",
+                 x=0.01, y=0.985, ha="left", fontsize=10.5, color=INK)
+    legend(fig, 0.915)
+    fig.subplots_adjust(left=0.115, right=0.99, top=0.76, bottom=0.14, wspace=0.12)
+    fig.savefig(os.path.join(FIG, "fig_slosh.png"), dpi=200)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     os.makedirs(FIG, exist_ok=True)
     eps = load("episodes.csv")
@@ -164,4 +198,6 @@ if __name__ == "__main__":
     fig_sensing(eps)
     if os.path.exists(os.path.join(RESULTS, "sweep.csv")):
         fig_sweep()
+    if os.path.exists(os.path.join(RESULTS, "slosh.csv")):
+        fig_slosh()
     print("figures in", os.path.abspath(FIG))
