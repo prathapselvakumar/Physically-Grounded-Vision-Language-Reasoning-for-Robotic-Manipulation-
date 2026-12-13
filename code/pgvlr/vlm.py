@@ -3,7 +3,7 @@
 ``run_vlm.py`` renders each scene, asks an open VLM about it and caches the
 answers in ``results/vlm_claims.json``. Agents read that cache, so the physics
 experiments stay fast and repeatable. The VLM sees only the image and the
-instruction. It never sets a force.
+instruction. It never affects a force.
 """
 from __future__ import annotations
 

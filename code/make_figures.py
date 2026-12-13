@@ -20,11 +20,13 @@ from pgvlr.vlm import RESULTS  # noqa: E402
 FIG = os.path.join(RESULTS, "figures")
 INK, SUB, GRID = "#191919", "#666666", "#e6e6e6"
 LABEL = {"always_liquid": "Always liquid bin", "open_loop": "VLM, no feedback", "retry": "VLM + retry", "touch": "Touch only",
-         "touch_vlm": "VLM + touch", "fingertip": "Touch + fingertip", "fingertip_trust": "VLM + fingertip, no checking",
-         "full": "VLM + fingertip, checked"}
+         "touch_vlm": "VLM + touch", "fingertip": "Touch + fingertip", "believe_act": "Believes, must act (50%)",
+         "check_act": "Checks, must act (50%)", "check_strict": "Checks, must act (5%)", "believe": "Believes, may hand over",
+         "target_only": "VLM picks only, may hand over", "full": "Checks, may hand over", "vcbm": "Learned with VCBM"}
 PARTS = {"Correct bin": (("success",), "#2a78d6"), "Handed to operator": (("handover",), "#c3c2b7"),
          "Dry waste in liquid bin": (("misroute",), "#eda100"), "Liquid in solid drum": (("hazard",), "#e34948"),
-         "Dropped or breached": (("lost", "breached"), "#4a3aa7"), "Wrong container": (("wrong_target",), "#1baf7a")}
+         "Dropped or breached": (("lost", "breached"), "#4a3aa7"), "Wrong container": (("wrong_target",), "#1baf7a"),
+         "Not lifted": (("not_lifted",), "#7a7970")}
 CATS = {"sample_bottle": "Plastic bottle", "glass_jar": "Glass jar", "sealed_canister": "Steel canister", "shielded_pot": "Lead pot"}
 plt.rcParams.update({"font.family": "Arial", "font.size": 9, "axes.edgecolor": SUB, "axes.labelcolor": INK, "xtick.color": SUB,
                      "ytick.color": SUB, "axes.spines.top": False, "axes.spines.right": False})
@@ -48,12 +50,12 @@ def stacked(ax, groups):
 
 
 def legend(fig, y):
-    fig.legend([plt.Rectangle((0, 0), 1, 1, color=c) for _, c in PARTS.values()], PARTS, ncol=6, fontsize=8, frameon=False,
+    fig.legend([plt.Rectangle((0, 0), 1, 1, color=c) for _, c in PARTS.values()], PARTS, ncol=7, fontsize=8, frameon=False,
                loc="upper left", bbox_to_anchor=(0.005, y), handlelength=1, columnspacing=1.2)
 
 
 def fig_outcomes(rows):
-    fig, ax = plt.subplots(figsize=(8.2, 3.9))
+    fig, ax = plt.subplots(figsize=(8.8, 4.6))
     stacked(ax, [[r for r in rows if r["agent"] == a] for a in LABEL])
     ax.set_yticks(range(len(LABEL)), LABEL.values(), color=INK)
     ax.set_xlabel("Share of scenes (%)")

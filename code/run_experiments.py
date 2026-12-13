@@ -21,7 +21,7 @@ from pgvlr.env import GloveboxEnv  # noqa: E402
 from pgvlr.scene import CATEGORIES, sample_scene  # noqa: E402
 from pgvlr.vlm import RESULTS, claim_for, load_claims, reliability  # noqa: E402
 
-DEV_SEED, TEST_SEED = 900_000, 1_000_000      # development scenes are never used for results
+DEV_SEED, TEST_SEED = 900_000, 2_000_000      # development scenes are never used for results
 _CL = _REL = None
 
 
@@ -59,17 +59,19 @@ def main():
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     ap.add_argument("--sweep", action="store_true")
     ap.add_argument("--dev", action="store_true", help="debug on development scenes")
+    ap.add_argument("--agents", nargs="+", default=list(AGENTS), help="robots to run (default: all)")
+    ap.add_argument("--out", help="output name in ../results, without .csv")
     a = ap.parse_args()
     split, base = ("dev", DEV_SEED) if a.dev else ("test", TEST_SEED)
     if a.sweep:
         jobs = [("full", c, s, k, split) for k in (0.0, 1.0, 2.0, 3.0, 4.0) for c, s in seeds(base, a.episodes)]
     else:
-        jobs = [(ag, c, s, 1.0, split) for c, s in seeds(base, a.episodes) for ag in AGENTS]
+        jobs = [(ag, c, s, 1.0, split) for c, s in seeds(base, a.episodes) for ag in a.agents]
     t0 = time.time()
     with Pool(a.workers) as pool:
         rows = pool.map(run_one, jobs, chunksize=4)
     print(f"{len(rows)} episodes in {time.time() - t0:.0f}s")
-    name = "dev" if a.dev else "sweep" if a.sweep else "episodes"
+    name = a.out or ("dev" if a.dev else "sweep" if a.sweep else "episodes")
     with open(os.path.join(RESULTS, name + ".csv"), "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()

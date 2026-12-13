@@ -16,8 +16,11 @@ the contents entirely: nothing inside can be seen.
 
 Simulation and estimator deliberately differ. The simulated reading also has
 an unknown gap, true wall thickness, per-grasp gain loss to ground, crosstalk
-between electrodes, stray offset and, sometimes, a liquid film on the outside.
-The estimator (``belief.py``) knows none of these individually.
+between electrodes, stray offset and, sometimes, a liquid film on the outside,
+and the contents' electrical properties differ from the handbook values.
+The estimator (``belief.py``) uses design and handbook values only. It does share
+the layered-capacitor equation and the list of possible contents, so its
+accuracy here is a best case.
 """
 from __future__ import annotations
 
@@ -34,7 +37,6 @@ TAXEL_H = 2 * PAD_HALF_H / N_TAXELS        # 8 mm
 ELECTRODE_W = 0.020
 AREA = TAXEL_H * ELECTRODE_W
 GAP_CURVE = (ELECTRODE_W / 2) ** 2 / (6 * OBJ_R)   # mean air gap of a flat pad on a cylinder
-GAP_NOM = GAP_CURVE + 0.15e-3
 NOISE_FF = 2.0
 
 
@@ -66,6 +68,9 @@ class ContentsFingertip:
 
     def __init__(self, rng: np.random.Generator, nuisance: float = 1.0):
         self.rng, self.k = rng, nuisance
+        # this container's contents are not exactly the handbook material
+        self.eps_err = 1 + rng.uniform(-0.2, 0.2) * nuisance
+        self.sig_err = float(np.exp(rng.normal(0, 0.5 * nuisance)))
 
     def read(self, obj: ObjectSpec, pad_z: float) -> TipReading:
         rng, k, wall, c = self.rng, self.k, WALLS[obj.wall], CONTENTS[obj.contents]
@@ -81,7 +86,7 @@ class ContentsFingertip:
             cs = np.full((N_TAXELS, len(FREQS)), EPS0 * AREA / (2 * gap) * 1e15, complex)
         else:
             w = coverage(obj.fill, pad_z)[:, None]
-            full = layered_cstar(c["eps"], c["sigma"], obj.wall_t, wall["eps"], gap)
+            full = layered_cstar(max(1.0, c["eps"] * self.eps_err), c["sigma"] * self.sig_err, obj.wall_t, wall["eps"], gap)
             dry = layered_cstar(1.0, 0.0, obj.wall_t, wall["eps"], gap)
             cs = gain * (w * full + (1 - w) * dry)
             pad = np.pad(cs, ((1, 1), (0, 0)), mode="edge")
