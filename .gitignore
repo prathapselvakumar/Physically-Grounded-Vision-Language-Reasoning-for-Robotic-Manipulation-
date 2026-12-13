@@ -25,3 +25,6 @@ node_modules/
 # Regenerate with: run_vlm.py render, run_experiments.py --dev
 results/vlm_images/
 results/dev.csv
+
+# Claude Code project settings (kept locally)
+.claude/
