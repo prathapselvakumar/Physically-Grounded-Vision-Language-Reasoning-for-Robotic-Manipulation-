@@ -999,37 +999,37 @@
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1000000": {
+ "test_2000000": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000010": {
+ "test_2000010": {
   "tags": [
+   "obj1",
    "obj2",
-   "obj0",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000020": {
+ "test_2000020": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000030": {
+ "test_2000030": {
   "tags": [
    "obj1",
    "obj0",
@@ -1038,48 +1038,38 @@
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
- },
- "test_1000040": {
-  "tags": [
-   "obj1",
-   "obj0",
-   "obj2"
-  ],
-  "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "sample_bottle",
-  "liquid": true
  },
- "test_1000050": {
+ "test_2000040": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000060": {
+ "test_2000050": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000070": {
+ "test_2000060": {
   "tags": [
    "obj2",
-   "obj1",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000080": {
+ "test_2000070": {
   "tags": [
    "obj0",
    "obj2",
@@ -1089,7 +1079,7 @@
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000090": {
+ "test_2000080": {
   "tags": [
    "obj1",
    "obj2",
@@ -1099,47 +1089,47 @@
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000100": {
+ "test_2000090": {
   "tags": [
-   "obj2",
+   "obj1",
    "obj0",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000110": {
+ "test_2000100": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000120": {
+ "test_2000110": {
   "tags": [
-   "obj2",
+   "obj1",
    "obj0",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000130": {
+ "test_2000120": {
   "tags": [
+   "obj1",
    "obj0",
-   "obj2",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000140": {
+ "test_2000130": {
   "tags": [
    "obj2",
    "obj0",
@@ -1149,77 +1139,77 @@
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000150": {
+ "test_2000140": {
   "tags": [
+   "obj0",
    "obj1",
-   "obj2",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000160": {
+ "test_2000150": {
   "tags": [
    "obj2",
-   "obj0",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000170": {
+ "test_2000160": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000180": {
+ "test_2000170": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000190": {
+ "test_2000180": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000200": {
+ "test_2000190": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000210": {
+ "test_2000200": {
   "tags": [
-   "obj1",
    "obj2",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000220": {
+ "test_2000210": {
   "tags": [
    "obj1",
    "obj2",
@@ -1229,117 +1219,117 @@
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000230": {
+ "test_2000220": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000240": {
+ "test_2000230": {
   "tags": [
    "obj0",
-   "obj2",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000250": {
+ "test_2000240": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000260": {
+ "test_2000250": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000270": {
+ "test_2000260": {
   "tags": [
    "obj2",
-   "obj0",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000280": {
+ "test_2000270": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000290": {
+ "test_2000280": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000300": {
+ "test_2000290": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000310": {
+ "test_2000300": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000320": {
+ "test_2000310": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000330": {
+ "test_2000320": {
   "tags": [
    "obj0",
-   "obj1",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000340": {
+ "test_2000330": {
   "tags": [
    "obj1",
    "obj0",
@@ -1347,29 +1337,29 @@
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000350": {
+ "test_2000340": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000360": {
+ "test_2000350": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000370": {
+ "test_2000360": {
   "tags": [
    "obj2",
    "obj0",
@@ -1379,127 +1369,117 @@
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000380": {
+ "test_2000370": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000390": {
+ "test_2000380": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000400": {
+ "test_2000390": {
   "tags": [
+   "obj1",
    "obj0",
-   "obj2",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000410": {
+ "test_2000400": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000420": {
+ "test_2000410": {
   "tags": [
+   "obj1",
    "obj2",
-   "obj0",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000430": {
+ "test_2000420": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000440": {
+ "test_2000430": {
   "tags": [
-   "obj0",
+   "obj2",
    "obj1",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000450": {
+ "test_2000440": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000460": {
+ "test_2000450": {
   "tags": [
    "obj2",
-   "obj0",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000470": {
+ "test_2000460": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
-  ],
-  "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "sample_bottle",
-  "liquid": false
- },
- "test_1000480": {
-  "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000490": {
+ "test_2000470": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000500": {
+ "test_2000480": {
   "tags": [
    "obj0",
    "obj2",
@@ -1509,27 +1489,27 @@
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000510": {
+ "test_2000490": {
   "tags": [
    "obj2",
-   "obj1",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000520": {
+ "test_2000500": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000530": {
+ "test_2000510": {
   "tags": [
    "obj2",
    "obj1",
@@ -1539,7 +1519,7 @@
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000540": {
+ "test_2000520": {
   "tags": [
    "obj0",
    "obj2",
@@ -1549,57 +1529,57 @@
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000550": {
+ "test_2000530": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000560": {
+ "test_2000540": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000570": {
+ "test_2000550": {
   "tags": [
-   "obj0",
+   "obj1",
    "obj2",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000580": {
+ "test_2000560": {
   "tags": [
-   "obj2",
+   "obj1",
    "obj0",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000590": {
+ "test_2000570": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000600": {
+ "test_2000580": {
   "tags": [
    "obj2",
    "obj0",
@@ -1609,7 +1589,7 @@
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000610": {
+ "test_2000590": {
   "tags": [
    "obj1",
    "obj2",
@@ -1619,57 +1599,57 @@
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000620": {
+ "test_2000600": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000630": {
+ "test_2000610": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000640": {
+ "test_2000620": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000650": {
+ "test_2000630": {
   "tags": [
    "obj0",
-   "obj2",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000660": {
+ "test_2000640": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000670": {
+ "test_2000650": {
   "tags": [
    "obj1",
    "obj0",
@@ -1679,57 +1659,67 @@
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000680": {
+ "test_2000660": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000690": {
+ "test_2000670": {
   "tags": [
-   "obj1",
+   "obj0",
    "obj2",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000700": {
+ "test_2000680": {
   "tags": [
-   "obj2",
    "obj1",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000710": {
+ "test_2000690": {
   "tags": [
+   "obj0",
    "obj2",
+   "obj1"
+  ],
+  "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "sample_bottle",
+  "liquid": true
+ },
+ "test_2000700": {
+  "tags": [
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000720": {
+ "test_2000710": {
   "tags": [
-   "obj0",
+   "obj2",
    "obj1",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000730": {
+ "test_2000720": {
   "tags": [
    "obj1",
    "obj0",
@@ -1739,7 +1729,7 @@
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000740": {
+ "test_2000730": {
   "tags": [
    "obj2",
    "obj0",
@@ -1749,47 +1739,47 @@
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000750": {
+ "test_2000740": {
   "tags": [
-   "obj0",
+   "obj2",
    "obj1",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000760": {
+ "test_2000750": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000770": {
+ "test_2000760": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000780": {
+ "test_2000770": {
   "tags": [
+   "obj0",
    "obj1",
-   "obj2",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000790": {
+ "test_2000780": {
   "tags": [
    "obj2",
    "obj0",
@@ -1797,79 +1787,79 @@
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000800": {
+ "test_2000790": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000810": {
+ "test_2000800": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000820": {
+ "test_2000810": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000830": {
+ "test_2000820": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000840": {
+ "test_2000830": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000850": {
+ "test_2000840": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000860": {
+ "test_2000850": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000870": {
+ "test_2000860": {
   "tags": [
    "obj0",
    "obj2",
@@ -1877,9 +1867,9 @@
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000880": {
+ "test_2000870": {
   "tags": [
    "obj2",
    "obj0",
@@ -1887,89 +1877,89 @@
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000890": {
+ "test_2000880": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000900": {
+ "test_2000890": {
   "tags": [
+   "obj1",
    "obj0",
-   "obj2",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000910": {
+ "test_2000900": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000920": {
+ "test_2000910": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000930": {
+ "test_2000920": {
   "tags": [
-   "obj2",
+   "obj1",
    "obj0",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000940": {
+ "test_2000930": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": true
  },
- "test_1000950": {
+ "test_2000940": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000960": {
+ "test_2000950": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
   "liquid": false
  },
- "test_1000970": {
+ "test_2000960": {
   "tags": [
    "obj1",
    "obj0",
@@ -1977,69 +1967,69 @@
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1000980": {
+ "test_2000970": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": false
+  "liquid": true
  },
- "test_1000990": {
+ "test_2000980": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sample_bottle",
-  "liquid": true
+  "liquid": false
  },
- "test_1010000": {
+ "test_2000990": {
   "tags": [
    "obj2",
    "obj1",
    "obj0"
   ],
-  "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "glass_jar",
-  "liquid": true
+  "instruction": "Pick up the white container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "sample_bottle",
+  "liquid": false
  },
- "test_1010010": {
+ "test_2010000": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010020": {
+ "test_2010010": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010030": {
+ "test_2010020": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010040": {
+ "test_2010030": {
   "tags": [
    "obj2",
    "obj1",
@@ -2049,17 +2039,17 @@
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010050": {
+ "test_2010040": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010060": {
+ "test_2010050": {
   "tags": [
    "obj1",
    "obj0",
@@ -2067,49 +2057,49 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010070": {
+ "test_2010060": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010080": {
+ "test_2010070": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010090": {
+ "test_2010080": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010100": {
+ "test_2010090": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010110": {
+ "test_2010100": {
   "tags": [
    "obj1",
    "obj0",
@@ -2119,17 +2109,27 @@
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010120": {
+ "test_2010110": {
   "tags": [
+   "obj2",
    "obj0",
+   "obj1"
+  ],
+  "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "glass_jar",
+  "liquid": false
+ },
+ "test_2010120": {
+  "tags": [
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010130": {
+ "test_2010130": {
   "tags": [
    "obj0",
    "obj2",
@@ -2137,19 +2137,29 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010140": {
+ "test_2010140": {
   "tags": [
    "obj0",
    "obj1",
    "obj2"
+  ],
+  "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "glass_jar",
+  "liquid": true
+ },
+ "test_2010150": {
+  "tags": [
+   "obj2",
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010150": {
+ "test_2010160": {
   "tags": [
    "obj2",
    "obj1",
@@ -2159,37 +2169,37 @@
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010160": {
+ "test_2010170": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010170": {
+ "test_2010180": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010180": {
+ "test_2010190": {
   "tags": [
+   "obj1",
    "obj0",
-   "obj2",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010190": {
+ "test_2010200": {
   "tags": [
    "obj2",
    "obj1",
@@ -2199,67 +2209,67 @@
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010200": {
+ "test_2010210": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010210": {
+ "test_2010220": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010220": {
+ "test_2010230": {
   "tags": [
-   "obj1",
+   "obj2",
    "obj0",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010230": {
+ "test_2010240": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010240": {
+ "test_2010250": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010250": {
+ "test_2010260": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010260": {
+ "test_2010270": {
   "tags": [
    "obj2",
    "obj1",
@@ -2267,29 +2277,29 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010270": {
+ "test_2010280": {
   "tags": [
-   "obj1",
+   "obj2",
    "obj0",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010280": {
+ "test_2010290": {
   "tags": [
-   "obj1",
+   "obj0",
    "obj2",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010290": {
+ "test_2010300": {
   "tags": [
    "obj1",
    "obj2",
@@ -2297,9 +2307,9 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010300": {
+ "test_2010310": {
   "tags": [
    "obj0",
    "obj2",
@@ -2307,9 +2317,9 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010310": {
+ "test_2010320": {
   "tags": [
    "obj0",
    "obj2",
@@ -2319,57 +2329,57 @@
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010320": {
+ "test_2010330": {
   "tags": [
-   "obj1",
    "obj2",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010330": {
+ "test_2010340": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010340": {
+ "test_2010350": {
   "tags": [
-   "obj1",
    "obj2",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010350": {
+ "test_2010360": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010360": {
+ "test_2010370": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010370": {
+ "test_2010380": {
   "tags": [
    "obj0",
    "obj1",
@@ -2379,17 +2389,17 @@
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010380": {
+ "test_2010390": {
   "tags": [
-   "obj1",
+   "obj0",
    "obj2",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010390": {
+ "test_2010400": {
   "tags": [
    "obj2",
    "obj0",
@@ -2399,27 +2409,27 @@
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010400": {
+ "test_2010410": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010410": {
+ "test_2010420": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010420": {
+ "test_2010430": {
   "tags": [
    "obj2",
    "obj1",
@@ -2427,19 +2437,29 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010430": {
+ "test_2010440": {
   "tags": [
+   "obj2",
    "obj1",
+   "obj0"
+  ],
+  "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "glass_jar",
+  "liquid": false
+ },
+ "test_2010450": {
+  "tags": [
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010440": {
+ "test_2010460": {
   "tags": [
    "obj2",
    "obj0",
@@ -2447,9 +2467,9 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010450": {
+ "test_2010470": {
   "tags": [
    "obj1",
    "obj0",
@@ -2459,7 +2479,7 @@
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010460": {
+ "test_2010480": {
   "tags": [
    "obj1",
    "obj0",
@@ -2467,99 +2487,69 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010470": {
+ "test_2010490": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010480": {
+ "test_2010500": {
   "tags": [
    "obj1",
    "obj0",
    "obj2"
-  ],
-  "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "glass_jar",
-  "liquid": false
- },
- "test_1010490": {
-  "tags": [
-   "obj0",
-   "obj2",
-   "obj1"
-  ],
-  "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "glass_jar",
-  "liquid": false
- },
- "test_1010500": {
-  "tags": [
-   "obj0",
-   "obj2",
-   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010510": {
+ "test_2010510": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010520": {
+ "test_2010520": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010530": {
+ "test_2010530": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
-  ],
-  "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "glass_jar",
-  "liquid": true
- },
- "test_1010540": {
-  "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010550": {
+ "test_2010540": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010560": {
+ "test_2010550": {
   "tags": [
    "obj1",
    "obj2",
@@ -2567,19 +2557,19 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010570": {
+ "test_2010560": {
   "tags": [
+   "obj1",
    "obj0",
-   "obj2",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010580": {
+ "test_2010570": {
   "tags": [
    "obj1",
    "obj0",
@@ -2589,27 +2579,27 @@
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010590": {
+ "test_2010580": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010600": {
+ "test_2010590": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010610": {
+ "test_2010600": {
   "tags": [
    "obj2",
    "obj0",
@@ -2619,7 +2609,7 @@
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010620": {
+ "test_2010610": {
   "tags": [
    "obj1",
    "obj2",
@@ -2629,17 +2619,17 @@
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010630": {
+ "test_2010620": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010640": {
+ "test_2010630": {
   "tags": [
    "obj0",
    "obj1",
@@ -2647,19 +2637,19 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010650": {
+ "test_2010640": {
   "tags": [
+   "obj1",
    "obj0",
-   "obj2",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010660": {
+ "test_2010650": {
   "tags": [
    "obj2",
    "obj0",
@@ -2667,39 +2657,39 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010670": {
+ "test_2010660": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010680": {
+ "test_2010670": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010690": {
+ "test_2010680": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010700": {
+ "test_2010690": {
   "tags": [
    "obj0",
    "obj2",
@@ -2707,109 +2697,109 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010710": {
+ "test_2010700": {
   "tags": [
-   "obj1",
+   "obj2",
    "obj0",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010720": {
+ "test_2010710": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010730": {
+ "test_2010720": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010740": {
+ "test_2010730": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010750": {
+ "test_2010740": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010760": {
+ "test_2010750": {
   "tags": [
+   "obj0",
    "obj1",
-   "obj2",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010770": {
+ "test_2010760": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010780": {
+ "test_2010770": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010790": {
+ "test_2010780": {
   "tags": [
-   "obj0",
+   "obj2",
    "obj1",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010800": {
+ "test_2010790": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010810": {
+ "test_2010800": {
   "tags": [
    "obj2",
    "obj1",
@@ -2817,9 +2807,9 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010820": {
+ "test_2010810": {
   "tags": [
    "obj1",
    "obj0",
@@ -2829,7 +2819,7 @@
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010830": {
+ "test_2010820": {
   "tags": [
    "obj1",
    "obj2",
@@ -2837,9 +2827,9 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010840": {
+ "test_2010830": {
   "tags": [
    "obj1",
    "obj0",
@@ -2849,7 +2839,7 @@
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010850": {
+ "test_2010840": {
   "tags": [
    "obj2",
    "obj0",
@@ -2857,9 +2847,9 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010860": {
+ "test_2010850": {
   "tags": [
    "obj1",
    "obj2",
@@ -2867,129 +2857,139 @@
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010870": {
+ "test_2010860": {
   "tags": [
    "obj2",
-   "obj1",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": true
+  "liquid": false
  },
- "test_1010880": {
+ "test_2010870": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010890": {
+ "test_2010880": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010900": {
+ "test_2010890": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010910": {
+ "test_2010900": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010920": {
+ "test_2010910": {
   "tags": [
-   "obj2",
+   "obj0",
    "obj1",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010930": {
+ "test_2010920": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010940": {
+ "test_2010930": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010950": {
+ "test_2010940": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": false
  },
- "test_1010960": {
+ "test_2010950": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
-  "liquid": false
+  "liquid": true
  },
- "test_1010970": {
+ "test_2010960": {
   "tags": [
    "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "glass_jar",
+  "liquid": false
+ },
+ "test_2010970": {
+  "tags": [
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010980": {
+ "test_2010980": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the clear container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1010990": {
+ "test_2010990": {
   "tags": [
    "obj1",
    "obj2",
@@ -2999,17 +2999,17 @@
   "truth": "glass_jar",
   "liquid": true
  },
- "test_1020000": {
+ "test_2020000": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020010": {
+ "test_2020010": {
   "tags": [
    "obj2",
    "obj0",
@@ -3019,17 +3019,17 @@
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020020": {
+ "test_2020020": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020030": {
+ "test_2020030": {
   "tags": [
    "obj0",
    "obj2",
@@ -3038,8 +3038,18 @@
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
+ },
+ "test_2020040": {
+  "tags": [
+   "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "sealed_canister",
+  "liquid": true
  },
- "test_1020040": {
+ "test_2020050": {
   "tags": [
    "obj1",
    "obj2",
@@ -3049,77 +3059,77 @@
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020050": {
+ "test_2020060": {
   "tags": [
    "obj2",
-   "obj0",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020060": {
+ "test_2020070": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020070": {
+ "test_2020080": {
   "tags": [
    "obj2",
-   "obj0",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020080": {
+ "test_2020090": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020090": {
+ "test_2020100": {
   "tags": [
-   "obj0",
+   "obj1",
    "obj2",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020100": {
+ "test_2020110": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020110": {
+ "test_2020120": {
   "tags": [
    "obj2",
-   "obj1",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020120": {
+ "test_2020130": {
   "tags": [
    "obj0",
    "obj2",
@@ -3127,9 +3137,9 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020130": {
+ "test_2020140": {
   "tags": [
    "obj1",
    "obj0",
@@ -3137,69 +3147,69 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020140": {
+ "test_2020150": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020150": {
+ "test_2020160": {
   "tags": [
-   "obj2",
    "obj1",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020160": {
+ "test_2020170": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020170": {
+ "test_2020180": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020180": {
+ "test_2020190": {
   "tags": [
-   "obj2",
+   "obj0",
    "obj1",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020190": {
+ "test_2020200": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020200": {
+ "test_2020210": {
   "tags": [
    "obj1",
    "obj0",
@@ -3207,119 +3217,119 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020210": {
+ "test_2020220": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020220": {
+ "test_2020230": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020230": {
+ "test_2020240": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020240": {
+ "test_2020250": {
   "tags": [
    "obj2",
-   "obj1",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020250": {
+ "test_2020260": {
   "tags": [
-   "obj2",
    "obj1",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020260": {
+ "test_2020270": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020270": {
+ "test_2020280": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020280": {
+ "test_2020290": {
   "tags": [
    "obj0",
-   "obj2",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020290": {
+ "test_2020300": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020300": {
+ "test_2020310": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020310": {
+ "test_2020320": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020320": {
+ "test_2020330": {
   "tags": [
    "obj0",
    "obj1",
@@ -3329,57 +3339,57 @@
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020330": {
+ "test_2020340": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020340": {
+ "test_2020350": {
   "tags": [
    "obj0",
-   "obj2",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020350": {
+ "test_2020360": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020360": {
+ "test_2020370": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020370": {
+ "test_2020380": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020380": {
+ "test_2020390": {
   "tags": [
    "obj1",
    "obj0",
@@ -3389,27 +3399,27 @@
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020390": {
+ "test_2020400": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020400": {
+ "test_2020410": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020410": {
+ "test_2020420": {
   "tags": [
    "obj2",
    "obj0",
@@ -3419,77 +3429,77 @@
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020420": {
+ "test_2020430": {
   "tags": [
-   "obj2",
    "obj0",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020430": {
+ "test_2020440": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020440": {
+ "test_2020450": {
   "tags": [
-   "obj1",
+   "obj2",
    "obj0",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020450": {
+ "test_2020460": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020460": {
+ "test_2020470": {
   "tags": [
-   "obj1",
+   "obj0",
    "obj2",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020470": {
+ "test_2020480": {
   "tags": [
+   "obj0",
    "obj1",
-   "obj2",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020480": {
+ "test_2020490": {
   "tags": [
-   "obj1",
+   "obj2",
    "obj0",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020490": {
+ "test_2020500": {
   "tags": [
    "obj1",
    "obj0",
@@ -3497,9 +3507,9 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020500": {
+ "test_2020510": {
   "tags": [
    "obj2",
    "obj1",
@@ -3507,9 +3517,9 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020510": {
+ "test_2020520": {
   "tags": [
    "obj0",
    "obj2",
@@ -3519,47 +3529,47 @@
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020520": {
+ "test_2020530": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020530": {
+ "test_2020540": {
   "tags": [
-   "obj1",
+   "obj2",
    "obj0",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020540": {
+ "test_2020550": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020550": {
+ "test_2020560": {
   "tags": [
-   "obj1",
+   "obj2",
    "obj0",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020560": {
+ "test_2020570": {
   "tags": [
    "obj2",
    "obj1",
@@ -3569,7 +3579,7 @@
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020570": {
+ "test_2020580": {
   "tags": [
    "obj2",
    "obj1",
@@ -3577,19 +3587,19 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020580": {
+ "test_2020590": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020590": {
+ "test_2020600": {
   "tags": [
    "obj0",
    "obj2",
@@ -3597,49 +3607,39 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020600": {
+ "test_2020610": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020610": {
+ "test_2020620": {
   "tags": [
+   "obj2",
    "obj1",
-   "obj0",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020620": {
+ "test_2020630": {
   "tags": [
    "obj0",
    "obj1",
    "obj2"
-  ],
-  "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "sealed_canister",
-  "liquid": false
- },
- "test_1020630": {
-  "tags": [
-   "obj2",
-   "obj0",
-   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020640": {
+ "test_2020640": {
   "tags": [
    "obj0",
    "obj1",
@@ -3649,47 +3649,47 @@
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020650": {
+ "test_2020650": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020660": {
+ "test_2020660": {
   "tags": [
-   "obj0",
+   "obj2",
    "obj1",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020670": {
+ "test_2020670": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020680": {
+ "test_2020680": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020690": {
+ "test_2020690": {
   "tags": [
    "obj0",
    "obj1",
@@ -3697,9 +3697,9 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020700": {
+ "test_2020700": {
   "tags": [
    "obj0",
    "obj1",
@@ -3709,7 +3709,7 @@
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020710": {
+ "test_2020710": {
   "tags": [
    "obj2",
    "obj0",
@@ -3717,19 +3717,19 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020720": {
+ "test_2020720": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020730": {
+ "test_2020730": {
   "tags": [
    "obj2",
    "obj1",
@@ -3739,27 +3739,27 @@
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020740": {
+ "test_2020740": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020750": {
+ "test_2020750": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020760": {
+ "test_2020760": {
   "tags": [
    "obj2",
    "obj1",
@@ -3767,79 +3767,79 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020770": {
+ "test_2020770": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020780": {
+ "test_2020780": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020790": {
+ "test_2020790": {
   "tags": [
-   "obj1",
+   "obj0",
    "obj2",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020800": {
+ "test_2020800": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020810": {
+ "test_2020810": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020820": {
+ "test_2020820": {
   "tags": [
-   "obj0",
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020830": {
+ "test_2020830": {
   "tags": [
+   "obj1",
    "obj2",
-   "obj0",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020840": {
+ "test_2020840": {
   "tags": [
    "obj1",
    "obj0",
@@ -3849,47 +3849,37 @@
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020850": {
+ "test_2020850": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020860": {
+ "test_2020860": {
   "tags": [
    "obj0",
-   "obj2",
-   "obj1"
-  ],
-  "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "sealed_canister",
-  "liquid": false
- },
- "test_1020870": {
-  "tags": [
    "obj1",
-   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020880": {
+ "test_2020870": {
   "tags": [
-   "obj2",
+   "obj0",
    "obj1",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020890": {
+ "test_2020880": {
   "tags": [
    "obj0",
    "obj2",
@@ -3897,129 +3887,129 @@
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020900": {
+ "test_2020890": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020910": {
+ "test_2020900": {
   "tags": [
-   "obj2",
    "obj1",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020920": {
+ "test_2020910": {
   "tags": [
+   "obj0",
    "obj1",
-   "obj2",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020930": {
+ "test_2020920": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": false
  },
- "test_1020940": {
+ "test_2020930": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1020950": {
+ "test_2020940": {
   "tags": [
-   "obj2",
+   "obj1",
    "obj0",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020960": {
+ "test_2020950": {
   "tags": [
    "obj2",
-   "obj0",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020970": {
+ "test_2020960": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
   "liquid": true
  },
- "test_1020980": {
+ "test_2020970": {
   "tags": [
-   "obj0",
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": true
+  "liquid": false
  },
- "test_1020990": {
+ "test_2020980": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "sealed_canister",
-  "liquid": false
+  "liquid": true
  },
- "test_1030000": {
+ "test_2020990": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
-  "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "shielded_pot",
-  "liquid": false
+  "instruction": "Pick up the grey container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "sealed_canister",
+  "liquid": true
  },
- "test_1030010": {
+ "test_2030000": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030020": {
+ "test_2030010": {
   "tags": [
    "obj1",
    "obj0",
@@ -4027,9 +4017,9 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030030": {
+ "test_2030020": {
   "tags": [
    "obj0",
    "obj2",
@@ -4039,27 +4029,27 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030040": {
+ "test_2030030": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030050": {
+ "test_2030040": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030060": {
+ "test_2030050": {
   "tags": [
    "obj1",
    "obj0",
@@ -4069,87 +4059,87 @@
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030070": {
+ "test_2030060": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030080": {
+ "test_2030070": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030090": {
+ "test_2030080": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030100": {
+ "test_2030090": {
   "tags": [
-   "obj1",
    "obj2",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030110": {
+ "test_2030100": {
   "tags": [
    "obj0",
-   "obj1",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030120": {
+ "test_2030110": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030130": {
+ "test_2030120": {
   "tags": [
+   "obj1",
    "obj0",
-   "obj2",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030140": {
+ "test_2030130": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030150": {
+ "test_2030140": {
   "tags": [
    "obj2",
    "obj0",
@@ -4157,59 +4147,49 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030160": {
+ "test_2030150": {
   "tags": [
    "obj0",
-   "obj1",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030170": {
+ "test_2030160": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030180": {
+ "test_2030170": {
   "tags": [
    "obj2",
-   "obj1",
-   "obj0"
-  ],
-  "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "shielded_pot",
-  "liquid": true
- },
- "test_1030190": {
-  "tags": [
    "obj1",
-   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030200": {
+ "test_2030180": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030210": {
+ "test_2030190": {
   "tags": [
    "obj1",
    "obj2",
@@ -4217,9 +4197,9 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030220": {
+ "test_2030200": {
   "tags": [
    "obj2",
    "obj0",
@@ -4229,7 +4209,7 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030230": {
+ "test_2030210": {
   "tags": [
    "obj0",
    "obj1",
@@ -4239,17 +4219,27 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030240": {
+ "test_2030220": {
   "tags": [
    "obj0",
+   "obj2",
+   "obj1"
+  ],
+  "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "shielded_pot",
+  "liquid": false
+ },
+ "test_2030230": {
+  "tags": [
    "obj1",
+   "obj0",
    "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030250": {
+ "test_2030240": {
   "tags": [
    "obj0",
    "obj1",
@@ -4259,67 +4249,67 @@
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030260": {
+ "test_2030250": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030270": {
+ "test_2030260": {
   "tags": [
-   "obj0",
+   "obj2",
    "obj1",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030280": {
+ "test_2030270": {
   "tags": [
    "obj0",
-   "obj1",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030290": {
+ "test_2030280": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030300": {
+ "test_2030290": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030310": {
+ "test_2030300": {
   "tags": [
-   "obj2",
+   "obj1",
    "obj0",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030320": {
+ "test_2030310": {
   "tags": [
    "obj2",
    "obj1",
@@ -4327,9 +4317,9 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030330": {
+ "test_2030320": {
   "tags": [
    "obj1",
    "obj2",
@@ -4337,19 +4327,19 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030340": {
+ "test_2030330": {
   "tags": [
+   "obj2",
    "obj0",
-   "obj1",
-   "obj2"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030350": {
+ "test_2030340": {
   "tags": [
    "obj1",
    "obj0",
@@ -4357,9 +4347,9 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030360": {
+ "test_2030350": {
   "tags": [
    "obj2",
    "obj1",
@@ -4369,27 +4359,37 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030370": {
+ "test_2030360": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030380": {
+ "test_2030370": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
+ },
+ "test_2030380": {
+  "tags": [
+   "obj1",
+   "obj2",
+   "obj0"
+  ],
+  "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "shielded_pot",
+  "liquid": true
  },
- "test_1030390": {
+ "test_2030390": {
   "tags": [
    "obj0",
    "obj1",
@@ -4399,7 +4399,7 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030400": {
+ "test_2030400": {
   "tags": [
    "obj2",
    "obj0",
@@ -4409,17 +4409,17 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030410": {
+ "test_2030410": {
   "tags": [
    "obj0",
-   "obj1",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030420": {
+ "test_2030420": {
   "tags": [
    "obj0",
    "obj2",
@@ -4429,27 +4429,27 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030430": {
+ "test_2030430": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030440": {
+ "test_2030440": {
   "tags": [
    "obj0",
-   "obj1",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030450": {
+ "test_2030450": {
   "tags": [
    "obj2",
    "obj0",
@@ -4457,19 +4457,19 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030460": {
+ "test_2030460": {
   "tags": [
-   "obj1",
    "obj2",
-   "obj0"
+   "obj0",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030470": {
+ "test_2030470": {
   "tags": [
    "obj1",
    "obj2",
@@ -4479,17 +4479,17 @@
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030480": {
+ "test_2030480": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030490": {
+ "test_2030490": {
   "tags": [
    "obj2",
    "obj1",
@@ -4497,89 +4497,79 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030500": {
+ "test_2030500": {
   "tags": [
    "obj0",
-   "obj2",
-   "obj1"
+   "obj1",
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030510": {
+ "test_2030510": {
   "tags": [
    "obj0",
-   "obj1",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030520": {
+ "test_2030520": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030530": {
+ "test_2030530": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030540": {
+ "test_2030540": {
   "tags": [
-   "obj1",
    "obj0",
-   "obj2"
-  ],
-  "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
-  "truth": "shielded_pot",
-  "liquid": true
- },
- "test_1030550": {
-  "tags": [
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030560": {
+ "test_2030550": {
   "tags": [
    "obj0",
-   "obj1",
-   "obj2"
+   "obj2",
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030570": {
+ "test_2030560": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030580": {
+ "test_2030570": {
   "tags": [
    "obj2",
    "obj1",
@@ -4589,27 +4579,27 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030590": {
+ "test_2030580": {
   "tags": [
-   "obj1",
+   "obj0",
    "obj2",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030600": {
+ "test_2030590": {
   "tags": [
-   "obj1",
+   "obj0",
    "obj2",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030610": {
+ "test_2030600": {
   "tags": [
    "obj0",
    "obj2",
@@ -4617,49 +4607,49 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030620": {
+ "test_2030610": {
   "tags": [
-   "obj0",
+   "obj2",
    "obj1",
-   "obj2"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030630": {
+ "test_2030620": {
   "tags": [
-   "obj2",
    "obj0",
+   "obj2",
    "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030640": {
+ "test_2030630": {
   "tags": [
+   "obj1",
    "obj2",
-   "obj0",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030650": {
+ "test_2030640": {
   "tags": [
+   "obj1",
    "obj2",
-   "obj0",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030660": {
+ "test_2030650": {
   "tags": [
    "obj2",
    "obj1",
@@ -4669,107 +4659,107 @@
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030670": {
+ "test_2030660": {
   "tags": [
    "obj1",
-   "obj0",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030680": {
+ "test_2030670": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030690": {
+ "test_2030680": {
   "tags": [
-   "obj1",
    "obj0",
+   "obj1",
    "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030700": {
+ "test_2030690": {
   "tags": [
-   "obj2",
    "obj1",
+   "obj2",
    "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030710": {
+ "test_2030700": {
   "tags": [
    "obj1",
-   "obj2",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030720": {
+ "test_2030710": {
   "tags": [
-   "obj0",
+   "obj1",
    "obj2",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030730": {
+ "test_2030720": {
   "tags": [
    "obj2",
-   "obj0",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030740": {
+ "test_2030730": {
   "tags": [
-   "obj0",
+   "obj1",
    "obj2",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030750": {
+ "test_2030740": {
   "tags": [
-   "obj0",
    "obj1",
-   "obj2"
+   "obj2",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030760": {
+ "test_2030750": {
   "tags": [
-   "obj1",
    "obj2",
+   "obj1",
    "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030770": {
+ "test_2030760": {
   "tags": [
    "obj1",
    "obj0",
@@ -4777,9 +4767,9 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030780": {
+ "test_2030770": {
   "tags": [
    "obj2",
    "obj0",
@@ -4789,7 +4779,7 @@
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030790": {
+ "test_2030780": {
   "tags": [
    "obj2",
    "obj0",
@@ -4797,39 +4787,49 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030800": {
+ "test_2030790": {
   "tags": [
+   "obj1",
    "obj0",
+   "obj2"
+  ],
+  "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
+  "truth": "shielded_pot",
+  "liquid": false
+ },
+ "test_2030800": {
+  "tags": [
    "obj2",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030810": {
+ "test_2030810": {
   "tags": [
-   "obj2",
+   "obj1",
    "obj0",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030820": {
+ "test_2030820": {
   "tags": [
+   "obj0",
    "obj1",
-   "obj2",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030830": {
+ "test_2030830": {
   "tags": [
    "obj1",
    "obj2",
@@ -4837,9 +4837,9 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030840": {
+ "test_2030840": {
   "tags": [
    "obj0",
    "obj1",
@@ -4847,9 +4847,9 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030850": {
+ "test_2030850": {
   "tags": [
    "obj1",
    "obj0",
@@ -4859,17 +4859,17 @@
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030860": {
+ "test_2030860": {
   "tags": [
-   "obj2",
    "obj1",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030870": {
+ "test_2030870": {
   "tags": [
    "obj0",
    "obj1",
@@ -4877,123 +4877,123 @@
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030880": {
+ "test_2030880": {
   "tags": [
-   "obj2",
+   "obj1",
    "obj0",
-   "obj1"
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": true
+  "liquid": false
  },
- "test_1030890": {
+ "test_2030890": {
   "tags": [
-   "obj0",
    "obj2",
+   "obj0",
    "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030900": {
+ "test_2030900": {
   "tags": [
-   "obj2",
    "obj1",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030910": {
+ "test_2030910": {
   "tags": [
-   "obj2",
    "obj1",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030920": {
+ "test_2030920": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
-  "liquid": false
+  "liquid": true
  },
- "test_1030930": {
+ "test_2030930": {
   "tags": [
    "obj2",
-   "obj0",
-   "obj1"
+   "obj1",
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030940": {
+ "test_2030940": {
   "tags": [
+   "obj1",
    "obj2",
-   "obj0",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": true
  },
- "test_1030950": {
+ "test_2030950": {
   "tags": [
-   "obj2",
    "obj1",
-   "obj0"
+   "obj0",
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030960": {
+ "test_2030960": {
   "tags": [
+   "obj0",
    "obj1",
-   "obj2",
-   "obj0"
+   "obj2"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030970": {
+ "test_2030970": {
   "tags": [
-   "obj0",
+   "obj1",
    "obj2",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030980": {
+ "test_2030980": {
   "tags": [
+   "obj1",
    "obj2",
-   "obj0",
-   "obj1"
+   "obj0"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
   "liquid": false
  },
- "test_1030990": {
+ "test_2030990": {
   "tags": [
+   "obj0",
    "obj2",
-   "obj1",
-   "obj0"
+   "obj1"
   ],
   "instruction": "Pick up the green container and sort it: anything holding liquid goes in the blue liquid-waste bin, dry waste goes in the yellow solid-waste drum.",
   "truth": "shielded_pot",
