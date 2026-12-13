@@ -13,13 +13,15 @@ from math import erf
 import numpy as np
 
 from .scene import CATEGORIES, CONTENTS, INNER_VOLUME_L, WALLS
-from .sensing import AREA, EPS0, GAP_CURVE, TipReading, coverage, layered_cstar
+from .scene import OBJ_R
+from .sensing import AREA, EPS0, GAP_CURVE, TipReading, coverage, layered_cstar, slosh_amp
 
 CATS, CONT = list(CATEGORIES), list(CONTENTS)
 _LIQ = np.array([CONTENTS[c]["liquid"] for c in CONT])
 _RHO = np.array([CONTENTS[c]["density"] for c in CONT])
 _EPS = np.array([CONTENTS[c]["eps"] for c in CONT])
 _SIG = np.array([CONTENTS[c]["sigma"] for c in CONT])
+_ZETA = np.array([CONTENTS[c]["zeta"] for c in CONT])
 _TARE = np.array([CATEGORIES[c]["tare"] for c in CATS])
 _TOL = np.array([CATEGORIES[c]["tol"] for c in CATS])
 _CAP = np.array([CATEGORIES[c]["grip_cap"] for c in CATS])
@@ -144,6 +146,12 @@ class Belief:
 
     def coil(self, x: float):
         self._measure(-0.5 * ((x - _COIL[self.cat]) / 0.10) ** 2, tip=True)
+
+    def slosh(self, x: float):
+        """Residual sway after a shake (N). Handbook damping and the nominal shake; the floor is its expected value."""
+        pred = slosh_amp(self.fill, _RHO[self.cont], _ZETA[self.cont], OBJ_R - _WT[self.cat]) + 0.01
+        sd = np.sqrt(0.02 ** 2 + (0.4 * pred) ** 2)
+        self._measure(-0.5 * ((x - pred) / sd) ** 2 - np.log(sd))
 
     def capacitance(self, r: TipReading):
         cov = coverage(self.fill, r.pad_z)                              # (n, taxels)

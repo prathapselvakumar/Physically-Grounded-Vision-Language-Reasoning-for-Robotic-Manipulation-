@@ -1,4 +1,4 @@
-"""Thirteen robots that differ only in which evidence they use and what they do with doubt.
+"""Seventeen robots that differ only in which evidence they use and what they do with doubt.
 
 ====================  ====================================================================
 always_liquid         fixed motion, always the liquid bin (is the task trivially guessable?)
@@ -16,6 +16,10 @@ believe               description is fact; may hand over
 target_only           description ignored; may hand over
 full                  description checked; may hand over
 vcbm                  as full, but a policy learned with VCBM chooses each step (learning.py)
+full_slosh            as full, but shakes the lifted container when still unsure (slosh test)
+vcbm_slosh            as vcbm, with the slosh test as a sixth action (needs PGVLR_SLOSH=1)
+vcbm_raw              as vcbm_slosh, but its policy sees raw readings, not P(liquid) (needs PGVLR_SENSE=raw too)
+vcbm_raw8             as vcbm_raw, with finer bands (needs PGVLR_BANDS=8 too)
 ====================  ====================================================================
 
 Robots that may hand over share one rule: the solid drum only if P(liquid) <= 0.05, the
@@ -37,7 +41,7 @@ import numpy as np
 from .belief import CATS, Belief
 from .env import G, GloveboxEnv
 from .scene import BINS, FINGER_Z_OFFSET, OBJ_HZ, PAD_HALF_H
-from .sensing import ContentsFingertip
+from .sensing import ContentsFingertip, SloshSensor
 from .vlm import VLMClaim, make_instruction
 
 P_SOLID, P_LIQUID = 0.05, 0.80
@@ -79,6 +83,8 @@ class EpisodeResult:
     handled_liquid: bool = False       # does the container it actually handled hold liquid?
     target_ok: bool = True
     reprobed: bool = False
+    shaken: bool = False               # did the slosh test
+    slosh: Optional[float] = None      # its reading (N)
     drops: int = 0                     # times it let go of the container in the air
     handled_category: str = ""
     weigh_force: float = 0.0           # grip used to lift 3 cm
@@ -146,6 +152,7 @@ class Agent:
         s_tip, s_belief = np.random.default_rng(rng).integers(0, 2 ** 32, 2)
         self.tip = ContentsFingertip(np.random.default_rng(s_tip), nuisance)
         self.belief_rng = np.random.default_rng(s_belief)
+        self.slosher = SloshSensor(np.random.default_rng([int(s_tip), 7]), nuisance)    # own stream: others unchanged
 
     def run(self) -> EpisodeResult:
         env, o = self.env, self.env.scene.objects[0]
@@ -231,6 +238,7 @@ class Touch(Agent):
     check_type = True        # hand over if touch finds a different kind of container from the one asked for
     must_act = False         # always choose a bin; hand over only if it cannot hold the container
     act_limit = 0.5          # ... and then use the solid drum up to this probability of liquid
+    use_slosh = False        # shake the lifted container when still unsure (sensing.py, slosh test)
 
     def grip_for(self, mass, mu):
         return float(np.clip(SAFETY * mass * G / (2 * mu), 3.0, self.cap))
@@ -287,6 +295,8 @@ class Touch(Agent):
         while True:
             rd = self.read_at(z)
             if rd is not None:
+                if z == PAD_LOW:
+                    self.first_tip = rd                 # vcbm_raw's policy sees this reading, raw
                 b.coil(rd.coil)
                 if b.p_metal() > 0.9:
                     r.say(f"fingertip: coil {rd.coil:.2f}, metal wall; contents cannot be read")
@@ -329,6 +339,26 @@ class Touch(Agent):
             F = min(F * 1.5, self.cap)
             r.say(f"slip: regrip at {F:.1f} N")
         return None
+
+    # ---------------------------------------------------------------- shake
+    def shake(self, F) -> bool:
+        """With the container lifted: two quick sideways strokes, hold still, read the residual sway at the wrist.
+        Returns False if the container was dropped."""
+        r, env, res = self.robot, self.env, self.res
+        env.set_grip_force(min(F * 1.2, self.cap))
+        env.arm_slip_sensor(self.target)
+        home = env.hand_target.copy()
+        for dy in (0.015, -0.015, 0.015, 0.0):
+            if r.move(home + [0, dy, 0], speed=0.25, min_time=0.12, monitor=lambda s: s.slip > DROP_ALARM):
+                res.drops += 1
+                r.open()
+                return False
+        env.step(int(1.5 / env.model.opt.timestep))                  # the reading window
+        x = self.slosher.read(env.objects[self.target])
+        self.belief.slosh(x)
+        res.shaken, res.slosh = True, x
+        r.say(f"shake: residual sway {x:.3f} N, P(liquid) {self.belief.p_liquid():.2f}")
+        return True
 
     def transport(self, F, b) -> bool:
         r, env, res = self.robot, self.env, self.res
@@ -408,6 +438,10 @@ class Touch(Agent):
                 res.type_mismatch = True
                 if not self.must_act:
                     return self.hand_over("not the kind of container asked for")
+            if self.use_slosh and not self.must_act and not res.shaken and P_SOLID < p < P_LIQUID:
+                if not self.shake(F):
+                    return
+                p = res.p_liquid = b.p_liquid()
             if self.must_act:
                 dest = "liquid_bin" if p > self.act_limit else "solid_drum"
             elif p >= P_LIQUID:
@@ -461,6 +495,12 @@ class Full(Touch):
     name, use_tip, use_vlm = "full", True, True
 
 
+class FullSlosh(Full):
+    """The written rule with the slosh test: shake once more when the probability of liquid is still between
+    the two limits."""
+    name, use_slosh = "full_slosh", True
+
+
 class VCBMRobot(Touch):
     """The full robot, but VCBM's learned policy chooses each step: probe, weigh, liquid bin, drum or hand over.
 
@@ -472,16 +512,22 @@ class VCBMRobot(Touch):
     never to choose the bin.
     """
     name, use_tip, use_vlm = "vcbm", True, True
+    slosh_task, raw_task, folder, bands = False, False, "learning", 4     # which learning task its policy comes from
     _policy = None
 
     @classmethod
     def policy(cls):
         if cls._policy is None:
             import os
-            from .learning import load_policy
+            from .learning import RAW, RAW_EDGES, SLOSH, load_policy
             from .vlm import RESULTS
+            if RAW and len(RAW_EDGES[0]) + 1 != cls.bands:
+                raise RuntimeError(f"{cls.name} needs PGVLR_BANDS={cls.bands if cls.bands != 4 else 'unset'}")
+            if SLOSH != cls.slosh_task or RAW != cls.raw_task:
+                raise RuntimeError(f"{cls.name} needs PGVLR_SLOSH={'1' if cls.slosh_task else 'unset'} and "
+                                   f"PGVLR_SENSE={'raw' if cls.raw_task else 'unset'}")
             cls._policy = load_policy(os.environ.get("PGVLR_VCBM_POLICY")
-                                      or os.path.join(RESULTS, "learning", "vcbm_policy.json"))
+                                      or os.path.join(RESULTS, cls.folder, "vcbm_policy.json"))
         return cls._policy
 
     def view(self, probed, m):
@@ -497,8 +543,8 @@ class VCBMRobot(Touch):
         return c.p_liquid(), odd
 
     def execute(self):
-        from .learning import (APPROACH, DRUM, HAND, LIQ, MATERIALS, MAX_DECIDE, PROBE, VLM_CONTENTS, WEIGH,
-                               ACTIONS, band)
+        from .learning import (APPROACH, DRUM, HAND, LIQ, MATERIALS, MAX_DECIDE, PROBE, RAW, RAW_EDGES, SHAKE, SLOSH,
+                               VLM_CONTENTS, WEIGH, ACTIONS, band)
         from .vlm import MATERIAL_TO_CAT
         r, env, res = self.robot, self.env, self.res
         pol = self.policy()
@@ -513,7 +559,15 @@ class VCBMRobot(Touch):
         a = HAND
         for step in range(MAX_DECIDE):
             p, odd = self.view(probed, m)
-            s = (vc, vm, probed, int(m is not None), band(p), metal, odd, 0, APPROACH + step, 0, 0)
+            if RAW:                                     # quarters of the raw readings, 0 = not measured, as in training
+                tip = getattr(self, "first_tip", None) if probed else None
+                vals = (tip.coil if tip else None, float(tip.cap[:, 0].mean()) if tip else None, m,
+                        res.slosh if res.shaken else None)
+                seen = tuple(0 if v is None else 1 + int(np.searchsorted(e, v)) for e, v in zip(RAW_EDGES, vals))
+            else:
+                seen = (band(p), metal, odd)
+            s = ((vc, vm, probed, int(m is not None)) + ((int(res.shaken),) if SLOSH else ())
+                 + seen + (0, APPROACH + step, 0, 0))
             a = pol.act(s, explore=False)
             res.actions.append(ACTIONS[a])
             r.say(f"VCBM: P(liquid) {p:.2f}, {ACTIONS[a]}")
@@ -522,12 +576,16 @@ class VCBMRobot(Touch):
                     r.to_z(Z_GRASP, speed=0.1)
                 self.sense()
                 probed, metal, lifted = 1, int(b.p_metal() > 0.9), False
-            elif a == WEIGH and m is None:
-                out = self.heft(self.grip_for(b.mass_phys() if probed else 0.3, mu), mu)
-                if out is None:
-                    return self.hand_over("cannot hold within the grip limit")
-                m, F, mu = out
-                res.mass_est, res.weigh_force, lifted = m, F, True
+            elif (a == WEIGH and m is None) or (a == SHAKE and not res.shaken):
+                if not lifted:                          # shaking needs the container in the air
+                    out = self.heft(self.grip_for(b.mass_phys() if probed else 0.3, mu), mu)
+                    if out is None:
+                        return self.hand_over("cannot hold within the grip limit")
+                    mm, F, mu = out
+                    m = m if m is not None else mm
+                    res.mass_est, res.weigh_force, lifted = m, F, True
+                if a == SHAKE and not self.shake(F):
+                    return
             elif a in (LIQ, DRUM, HAND):
                 break
         else:
@@ -575,5 +633,22 @@ class VCBMRobot(Touch):
         self.hand_over("not in the bin")
 
 
+class VCBMSlosh(VCBMRobot):
+    """As vcbm, with the slosh test as a sixth action; its policy is trained with PGVLR_SLOSH=1."""
+    name, slosh_task, folder = "vcbm_slosh", True, "learning_slosh"
+
+
+class VCBMRaw(VCBMRobot):
+    """As vcbm_slosh, but the policy sees the raw fingertip, weight and sway readings, not P(liquid).
+    Trained with PGVLR_SLOSH=1 PGVLR_SENSE=raw. The two safety checks still use the belief."""
+    name, slosh_task, raw_task, folder = "vcbm_raw", True, True, "learning_raw"
+
+
+class VCBMRaw8(VCBMRaw):
+    """As vcbm_raw, with each reading cut into eighths (PGVLR_BANDS=8)."""
+    name, folder, bands = "vcbm_raw8", "learning_raw8", 8
+
+
 AGENTS = {a.name: a for a in (AlwaysLiquid, OpenLoop, Retry, Touch, TouchVLM, Fingertip, BelieveAct, CheckAct, CheckStrict,
-                              Believe, TargetOnly, Full, VCBMRobot)}
+                              Believe, TargetOnly, Full, VCBMRobot, FullSlosh, VCBMSlosh, VCBMRaw, VCBMRaw8)}
+DEFAULT_AGENTS = [n for n in AGENTS if n not in ("full_slosh", "vcbm_slosh", "vcbm_raw", "vcbm_raw8")]     # the slosh study runs separately

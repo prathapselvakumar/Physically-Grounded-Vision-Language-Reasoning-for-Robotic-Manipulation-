@@ -30,15 +30,16 @@ PAD_HALF_T = 0.005
 MAX_GRIP_FORCE = 80.0                    # N per finger
 
 # ----------------------------------------------------------------- contents
-# density (kg/L of fill), relative permittivity, conductivity (S/m), colour
+# density (kg/L of fill), relative permittivity, conductivity (S/m), colour, and sloshing damping ratio
+# (zeta: liquids only; handbook-style guesses that rise with viscosity, used by the slosh test)
 CONTENTS = {
-    "empty":   dict(liquid=False, density=0.00, eps=1.0,  sigma=0.0,  rgba=(1, 1, 1, 0)),
-    "wipes":   dict(liquid=False, density=0.15, eps=1.4,  sigma=0.0,  rgba=(0.93, 0.93, 0.88, 1)),
-    "powder":  dict(liquid=False, density=1.10, eps=2.6,  sigma=0.0,  rgba=(0.76, 0.66, 0.5, 1)),
-    "oil":     dict(liquid=True,  density=0.88, eps=2.2,  sigma=0.0,  rgba=(0.85, 0.65, 0.15, 0.9)),
-    "solvent": dict(liquid=True,  density=0.79, eps=24.0, sigma=1e-4, rgba=(0.7, 0.85, 0.95, 0.8)),
-    "water":   dict(liquid=True,  density=1.00, eps=78.0, sigma=0.01, rgba=(0.25, 0.5, 0.9, 0.8)),
-    "sludge":  dict(liquid=True,  density=1.30, eps=60.0, sigma=2.0,  rgba=(0.35, 0.3, 0.22, 0.95)),
+    "empty":   dict(liquid=False, density=0.00, eps=1.0,  sigma=0.0,  zeta=0.000, rgba=(1, 1, 1, 0)),
+    "wipes":   dict(liquid=False, density=0.15, eps=1.4,  sigma=0.0,  zeta=0.000, rgba=(0.93, 0.93, 0.88, 1)),
+    "powder":  dict(liquid=False, density=1.10, eps=2.6,  sigma=0.0,  zeta=0.000, rgba=(0.76, 0.66, 0.5, 1)),
+    "oil":     dict(liquid=True,  density=0.88, eps=2.2,  sigma=0.0,  zeta=0.030, rgba=(0.85, 0.65, 0.15, 0.9)),
+    "solvent": dict(liquid=True,  density=0.79, eps=24.0, sigma=1e-4, zeta=0.004, rgba=(0.7, 0.85, 0.95, 0.8)),
+    "water":   dict(liquid=True,  density=1.00, eps=78.0, sigma=0.01, zeta=0.005, rgba=(0.25, 0.5, 0.9, 0.8)),
+    "sludge":  dict(liquid=True,  density=1.30, eps=60.0, sigma=2.0,  zeta=0.150, rgba=(0.35, 0.3, 0.22, 0.95)),
 }
 LIQUID_NAMES = [n for n, c in CONTENTS.items() if c["liquid"]]
 DRY_NAMES = [n for n, c in CONTENTS.items() if not c["liquid"]]

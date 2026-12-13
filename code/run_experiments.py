@@ -16,7 +16,7 @@ from multiprocessing import Pool
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pgvlr.agents import AGENTS  # noqa: E402
+from pgvlr.agents import AGENTS, DEFAULT_AGENTS  # noqa: E402
 from pgvlr.env import GloveboxEnv  # noqa: E402
 from pgvlr.scene import CATEGORIES, sample_scene  # noqa: E402
 from pgvlr.vlm import RESULTS, claim_for, load_claims, reliability  # noqa: E402
@@ -59,7 +59,7 @@ def main():
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     ap.add_argument("--sweep", action="store_true")
     ap.add_argument("--dev", action="store_true", help="debug on development scenes")
-    ap.add_argument("--agents", nargs="+", default=list(AGENTS), help="robots to run (default: all)")
+    ap.add_argument("--agents", nargs="+", default=DEFAULT_AGENTS, help="robots to run (default: all but the slosh study)")
     ap.add_argument("--out", help="output name in ../results, without .csv")
     a = ap.parse_args()
     split, base = ("dev", DEV_SEED) if a.dev else ("test", TEST_SEED)

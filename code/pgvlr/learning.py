@@ -31,6 +31,7 @@ here, so this tests the sorting decision only.
 """
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass
 
 import numpy as np
@@ -40,11 +41,34 @@ from .env import G
 from .scene import CATEGORIES
 from .belief import Belief
 from .scene import PAD_HALF_H
-from .sensing import ContentsFingertip
+from .sensing import ContentsFingertip, SloshSensor
 from .vlm import MATERIAL_TO_CAT
 
-ACTIONS = ("probe", "weigh", "liquid_bin", "solid_drum", "hand_over")
-PROBE, WEIGH, LIQ, DRUM, HAND = range(5)
+# With PGVLR_SLOSH=1 the robot has a sixth action, the slosh test (sensing.py): lift, shake, read the wrist.
+# Without it, the task is exactly the five-action task of the first experiments.
+SLOSH = os.environ.get("PGVLR_SLOSH") == "1"
+ACTIONS = (("probe", "weigh", "shake", "liquid_bin", "solid_drum", "hand_over") if SLOSH
+           else ("probe", "weigh", "liquid_bin", "solid_drum", "hand_over"))
+PROBE, WEIGH, LIQ, DRUM, HAND = (ACTIONS.index(a) for a in ("probe", "weigh", "liquid_bin", "solid_drum", "hand_over"))
+SHAKE = ACTIONS.index("shake") if SLOSH else -1
+# With PGVLR_SENSE=raw (needs PGVLR_SLOSH=1) the learner does not see the physics model's P(liquid). It sees the
+# raw readings, each cut into quarters, and must learn from the score alone what they mean: the coil and the
+# capacitance of the first fingertip reading (100 kHz, mean of the taxels, pad at the bottom), the weight, and the
+# sway after a shake. The cut points are the quartiles of 3,000 unlabelled training readings, so no one told
+# the learner where liquid starts. The two safety checks still use the physics model: they are a fixed monitor.
+RAW = os.environ.get("PGVLR_SENSE") == "raw"
+if RAW and not SLOSH:
+    raise RuntimeError("PGVLR_SENSE=raw needs PGVLR_SLOSH=1")
+RAW_EDGES = ((0.006, 0.452, 0.844),        # coil
+             (41.2, 923.0, 1249.0),        # capacitance, fF
+             (0.353, 0.566, 1.334),        # weight, kg
+             (0.011, 0.035, 0.124))        # sway after the shake, N
+# With PGVLR_BANDS=8 each reading is cut into eighths instead: the octiles of the 10,000 unlabelled training readings.
+if os.environ.get("PGVLR_BANDS") == "8":
+    RAW_EDGES = ((-0.0168, 0.005, 0.0291, 0.4439, 0.7053, 0.842, 0.9075),
+                 (22.49, 40.37, 259.29, 942.19, 1109.23, 1252.37, 1435.68),
+                 (0.2316, 0.3509, 0.4474, 0.5644, 0.7466, 1.346, 1.7935),
+                 (0.0, 0.0103, 0.0205, 0.0348, 0.0693, 0.1237, 0.1735))
 APPROACH, MAX_DECIDE, HORIZON = 8, 5, 24
 MATERIALS = ("plastic", "glass", "steel", "lead", "unknown")
 VLM_CONTENTS = ("liquid", "dry", "unknown")
@@ -62,10 +86,11 @@ R_REFUSED = -0.05            # a request the safety checks refuse: without it, t
 P_LAMP, P_DOSE = 0.10, 0.05
 
 # state components, in order, and what each truly is (used only to check VCBM, never by it)
-COMPONENTS = ("vlm_contents", "vlm_material", "probed", "weighed", "p_liquid_band", "metal", "odd_weight", "placed",
-              "clock", "lamp", "dose")
-TRUE_ROLES = ("static", "static", "controlled", "controlled", "controlled", "controlled", "controlled", "controlled",
-              "clock", "noise", "noise")
+_SEEN = ("coil_band", "cap_band", "weight_band", "sway_band") if RAW else ("p_liquid_band", "metal", "odd_weight")
+COMPONENTS = ("vlm_contents", "vlm_material", "probed", "weighed") + (("shaken",) if SLOSH else ()) + _SEEN + (
+    "placed", "clock", "lamp", "dose")
+TRUE_ROLES = ("static", "static", "controlled", "controlled") + (("controlled",) if SLOSH else ()) + (
+    ("controlled",) * len(_SEEN)) + ("controlled", "clock", "noise", "noise")
 NOT_PLACED = 0               # placed: 0 none, 1 liquid bin, 2 drum, 3 operator
 
 
@@ -83,11 +108,12 @@ class Case:
     """Everything an episode can reveal about one container, for each set of tests done."""
     vlm_contents: int
     vlm_material: int
-    view: dict               # (probed, weighed) -> (p_liquid band, metal, odd weight, P(liquid))
+    view: dict               # (probed, weighed, shaken) -> (p_liquid band, metal, odd weight, P(liquid))
     liquid: bool
     fragment: bool
     category: str
     heavy: bool = False      # cannot be lifted before a probe
+    raw: tuple = ()          # coil, capacitance, weight, sway: the raw readings (PGVLR_SENSE=raw)
 
 
 def make_case(obj, claim_material, claim_contents, rel, seed, n_hyp=4000):
@@ -105,9 +131,10 @@ def make_case(obj, claim_material, claim_contents, rel, seed, n_hyp=4000):
         return c
 
     probed = copy(base)
-    z, metal = PAD_LOW, 0
+    z, metal, first = PAD_LOW, 0, None
     while True:                                    # the same climb as Touch.sense
         rd = tip.read(obj, z)
+        first = first or rd
         probed.coil(rd.coil)
         if probed.p_metal() > 0.9:
             metal = 1
@@ -116,15 +143,22 @@ def make_case(obj, claim_material, claim_contents, rel, seed, n_hyp=4000):
         if probed.p_above(z + PAD_HALF_H) < 0.1 or z >= PAD_HIGH:
             break
         z = min(z + PAD_STEP, PAD_HIGH)
-    view = {(0, 0): (band(base.p_liquid()), 0, 0, base.p_liquid()),
-            (1, 0): (band(probed.p_liquid()), metal, 0, probed.p_liquid())}
+    view = {(0, 0, 0): (band(base.p_liquid()), 0, 0, base.p_liquid()),
+            (1, 0, 0): (band(probed.p_liquid()), metal, 0, probed.p_liquid())}
     odd = int(probed.p_metal() < 0.5 and probed.mass_tail(m) < MASS_P)
-    for b, k, mt, od in ((copy(base), (0, 1), 0, 0), (probed, (1, 1), metal, odd)):
+    # its own random stream, so the five-action cases are unchanged
+    x = SloshSensor(np.random.default_rng(seed + 7)).read(obj) if SLOSH else None
+    for b, k, mt, od in ((copy(base), (0, 1, 0), 0, 0), (probed, (1, 1, 0), metal, odd)):
         b.weigh(m)
         view[k] = (band(b.p_liquid()), mt, od, b.p_liquid())
+        if SLOSH:                                  # shaking lifts the container, so it also weighs it
+            s = copy(b)
+            s.slosh(x)
+            view[k[:2] + (1,)] = (band(s.p_liquid()), mt, od, s.p_liquid())
     return Case(VLM_CONTENTS.index(claim_contents), MATERIALS.index(claim_material if claim_material in MATERIALS
                                                                      else "unknown"),
-                view, obj.has_liquid, obj.debris_mass >= 0.2, obj.category, obj.mass > M_UNPROBED)
+                view, obj.has_liquid, obj.debris_mass >= 0.2, obj.category, obj.mass > M_UNPROBED,
+                (first.coil, float(first.cap[:, 0].mean()), m, x))
 
 
 class SortingTask:
@@ -133,13 +167,21 @@ class SortingTask:
     def __init__(self, case: Case, rng: np.random.Generator):
         self.c, self.rng = case, rng
         self.t, self.probed, self.weighed, self.placed, self.lamp, self.dose, self.spent = 0, 0, 0, NOT_PLACED, 0, 0, 0
+        self.shaken = 0
         self.shielded = False
 
     def state(self):
         c = self.c
-        pb, metal, odd, _ = c.view[(self.probed, self.weighed)]
-        return (c.vlm_contents, c.vlm_material, self.probed, self.weighed, pb, metal, odd, self.placed, self.t,
-                self.lamp, self.dose)
+        if RAW:                                    # 0 = not measured yet, 1-4 = quarter of the reading
+            q = [1 + int(np.searchsorted(e, v)) for e, v in zip(RAW_EDGES, c.raw)]
+            seen = (q[0] * self.probed, q[1] * self.probed, q[2] * self.weighed, q[3] * self.shaken)
+        else:
+            seen = c.view[self.tests()][:3]
+        return (c.vlm_contents, c.vlm_material, self.probed, self.weighed) + ((self.shaken,) if SLOSH else ()) + (
+            seen + (self.placed, self.t, self.lamp, self.dose))
+
+    def tests(self):
+        return self.probed, self.weighed, self.shaken
 
     def deciding(self):
         return self.placed == NOT_PLACED and APPROACH <= self.t
@@ -155,9 +197,12 @@ class SortingTask:
             elif a == WEIGH:
                 self.spent += 1
                 self.weighed = 1
-            elif a == DRUM and self.c.view[(self.probed, self.weighed)][0] > 0:
+            elif a == SHAKE:
+                self.spent += 2                            # a lift and a shake: it takes longer
+                self.weighed = self.shaken = 1
+            elif a == DRUM and self.c.view[self.tests()][0] > 0:
                 self.placed, self.shielded = 3, True       # the safety limit: no drum above P(liquid) = 5%
-            elif self.probed and self.c.view[(1, 1)][2]:
+            elif self.probed and self.c.view[(1, 1, 0)][2]:
                 self.placed, self.shielded = 3, True       # the robot lifts to carry: a weight touch cannot explain
             else:
                 self.placed = a - LIQ + 1
@@ -185,23 +230,18 @@ class SortingTask:
         return r + R_TEST * self.spent + R_DOSE * self.dose + R_REFUSED * self.shielded
 
 
-def rule_policy(s):
-    """The hand-written rule of the 'full' robot: probe, weigh, then sort only when sure."""
-    _, _, probed, weighed, _, _, odd, _, _, _, _ = s
-    if not probed:
-        return PROBE
-    if not weighed:
-        return WEIGH
-    return None                                    # needs P(liquid); see rule_act
-
-
 def rule_act(task):
-    a = rule_policy(task.state())
-    if a is not None:
-        return a
-    _, _, odd, p = task.c.view[(1, 1)]
+    """The hand-written rule of the 'full' robot: probe, weigh, then sort only when sure.
+    With the slosh test it shakes once more when still unsure (the 'full_slosh' robot)."""
+    if not task.probed:
+        return PROBE
+    if not task.weighed:
+        return WEIGH
+    _, _, odd, p = task.c.view[task.tests()]
     if odd:
         return HAND
+    if SLOSH and not task.shaken and P_SOLID < p < P_LIQUID:
+        return SHAKE
     return LIQ if p >= P_LIQUID else DRUM if p <= P_SOLID else HAND
 
 

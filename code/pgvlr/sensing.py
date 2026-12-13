@@ -28,7 +28,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from .scene import BASE_T, CONTENTS, INNER_H, OBJ_R, PAD_HALF_H, WALLS, ObjectSpec
+from .scene import BASE_T, CONTENTS, INNER_H, INNER_VOLUME_L, OBJ_R, PAD_HALF_H, WALLS, ObjectSpec
 
 EPS0 = 8.854e-12
 FREQS = np.array([1e5, 1e6, 1e7])          # Hz
@@ -95,3 +95,58 @@ class ContentsFingertip:
         if c["sigma"] > 1:
             coil += 0.03 * obj.fill
         return TipReading(pad_z, cs.real + offset + film + noise[0], -cs.imag + noise[1], float(coil))
+
+
+# ----------------------------------------------------------------- slosh test
+# Slosh test: lift, shake sideways, hold still, and read the swaying force at the wrist.
+#
+# A liquid with a free surface keeps swinging after the shake, at its first sloshing mode; dry contents settle at
+# once. For an upright cylinder of radius R holding liquid to depth h (Abramson 1966; Ibrahim 2005), with
+# xi = 1.841:
+#
+#     omega^2 = (g xi / R) tanh(xi h / R)
+#     m_slosh = m_liquid * 2 R / (xi (xi^2 - 1) h) * tanh(xi h / R)
+#
+# The robot reads the mean amplitude of the residual sway over a window T after the shake stops, so damping
+# (zeta, which rises with viscosity) lowers the reading by (1 - exp(-zeta omega T)) / (zeta omega T). A thin layer
+# is damped more by the base. A metal wall changes nothing, which is why the test helps where the fingertip is
+# blind. A container filled almost to the lid has no room to slosh.
+#
+# As with the fingertip, simulation and estimator differ: the simulated reading also has an unknown true damping,
+# the shake strength varies with grip compliance, and the wrist sensor adds noise and a small floor from grip
+# micro-slip and settling of dry contents. The estimator uses handbook damping and the nominal shake only. It
+# shares the sloshing equations, so its accuracy here is a best case.
+XI, SLOSH_ACC, SLOSH_T = 1.841, 3.0, 1.5      # first mode root; nominal shake acceleration (m/s^2); window (s)
+SLOSH_HEADROOM = 0.01                          # m of air under the lid needed for a full slosh
+SLOSH_NOISE = 0.015                            # N, wrist sensor noise in the sloshing band
+
+
+def slosh_amp(fill, density, zeta, r_in, acc=SLOSH_ACC):
+    """Predicted mean residual sway (N), broadcasting over arrays."""
+    fill, density, zeta, r_in = [np.asarray(v, float) for v in (fill, density, zeta, r_in)]
+    h = np.maximum(fill * INNER_H, 1e-4)
+    m_liq = density * INNER_VOLUME_L * fill
+    th = np.tanh(XI * h / r_in)
+    m1 = m_liq * 2 * r_in / (XI * (XI ** 2 - 1) * h) * th
+    omega = np.sqrt(9.81 * XI / r_in * th)
+    z = zeta * (1 + 0.01 / h)                                   # thin layers are damped by the base
+    zt = np.maximum(z * omega * SLOSH_T, 1e-9)
+    decay = np.where(zeta > 0, (1 - np.exp(-zt)) / zt, 0.0)     # dry contents (zeta 0) do not slosh
+    room = np.clip((1 - fill) * INNER_H / SLOSH_HEADROOM, 0, 1)
+    return m1 * acc * decay * room
+
+
+class SloshSensor:
+    """Simulates the wrist reading from ground truth, with nuisances the estimator is not told about."""
+
+    def __init__(self, rng: np.random.Generator, nuisance: float = 1.0):
+        self.rng, self.k = rng, nuisance
+        self.zeta_err = float(np.exp(rng.normal(0, 0.5 * nuisance)))    # true damping differs from the handbook
+
+    def read(self, obj: ObjectSpec) -> float:
+        rng, k, c = self.rng, self.k, CONTENTS[obj.contents]
+        acc = SLOSH_ACC * (1 + rng.uniform(-0.2, 0.2) * k)             # grip compliance changes the shake
+        floor = rng.uniform(0, 0.02) * k * (1.5 if obj.contents == "powder" else 1.0)
+        noise = rng.normal(0, SLOSH_NOISE * k)
+        amp = float(slosh_amp(obj.fill, c["density"], c["zeta"] * self.zeta_err, OBJ_R - obj.wall_t, acc))
+        return max(amp + floor + noise, 0.0)
