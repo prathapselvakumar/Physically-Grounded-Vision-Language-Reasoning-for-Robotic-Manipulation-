@@ -19,6 +19,9 @@ const IMG = {
 };
 const S = JSON.parse(fs.readFileSync(path.join(RES, "summary.json"), "utf8"));
 const A = S.agents;
+const SL = JSON.parse(fs.readFileSync(path.join(RES, "slosh_summary.json"), "utf8")); // shake test, learned senses
+const PH = SL.physics;
+const metal = (a) => PH[a].sorted_by_type.sealed_canister + PH[a].sorted_by_type.shielded_pot;
 const p1 = (x) => String(Math.round(x * 10000) / 100) + "%"; // 1.25% stays 1.25%, as in the README
 const pct = (x) => Math.round(x * 100);
 const pv = (x) => (x < 0.001 ? "< 0.001" : x < 0.01 ? x.toFixed(3) : x.toFixed(2));
@@ -222,7 +225,7 @@ async function icon(Comp, color, size = 256) {
   };
   const FC = S.forced_choice;
   cardText(1.5, 2.45, "Why the fingertip matters", `Powder can weigh as much as liquid. By weight alone, the best guess was right ${pct(FC.touch.plastic_glass.p)}% of the time; with the fingertip, ${pct(FC.fingertip.plastic_glass.p)}%.`);
-  cardText(4.2, 2.3, "Why metal is hard", "A metal wall blocks the electric field. The robot detects this and hands over. Ultrasound and tilting are the next probes to test.");
+  cardText(4.2, 2.3, "Why metal is hard", `A metal wall blocks the electric field, so the robot hands over. A shake test lets it sort ${metal("full_slosh")} of 200 metal containers (slide 14).`);
   s.addNotes("On plastic and glass the checked robot sorts about four in ten by itself. On steel and lead it hands over everything it does not damage, which is the right behaviour: it knows it cannot tell. The percentages on the right are for plastic and glass, if the robot were forced to choose. Ultrasonic level measurement through metal walls has been shown by others, so it is the first alternative to test.");
 
   // ============================================================ 9 Failures
@@ -231,7 +234,7 @@ async function icon(Comp, color, size = 256) {
   table(s, [[head("What went wrong"), head("How often"), head("Next step")],
     ["The model picked the wrong container", `${S.wrong_pick.n} of 400 scenes; touch noticed ${S.wrong_pick.caught}`, "Catch the rest: a second view, or ask the operator"],
     ["Adding the model lowered the share sorted correctly", `${p1(A.fingertip.success.p)} without it, ${p1(A.full.success.p)} with it`, "Better models; measure how reliable each kind of claim is"],
-    ["The robot could not read through metal", `${S.handover_full.metal_unsure} of ${S.handover_full.n} hand-overs`, "Ultrasound, tilt and slosh tests"],
+    ["The robot could not read through metal", `${S.handover_full.metal_unsure} of ${S.handover_full.n} hand-overs`, `A shake test: ${metal("full_slosh")} of 200 sorted in simulation; then ultrasound`],
     ["Oil looked like dry waste", "All 8 liquid-in-drum scenes of the touch-checking robots", "Calibrate the sensor; find a probe that can see oil"],
     ["Light metal fragments were missed", `${S.verify["fragment_under_0.2kg"].flagged.k} of ${S.verify["fragment_under_0.2kg"].flagged.n} found (${S.verify["fragment_0.2kg_up"].flagged.k} of ${S.verify["fragment_0.2kg_up"].flagged.n} when 0.2 kg or more)`, "Better weighing; X-ray downstream"]],
     { x: 0.6, y: 1.45, w: 12.13, colW: [4.6, 3.13, 4.4], rowH: [0.45, 0.85, 0.85, 0.85, 0.85, 0.85], fontSize: 16 });
@@ -307,6 +310,24 @@ async function icon(Comp, color, size = 256) {
   ], { x: 0.6, y: 6.08, w: 12.1, h: 0.4, fontSize: 15 });
   txt(s, `Right: the first 5 seeds. A second run of 5 new seeds also ended at ${span("sorted")} sorted, ${span("unsafe")} unsafe. Not yet tested: substances it never trained on, and real hardware.`, { x: 0.6, y: 6.5, w: 12.1, h: 0.35, fontSize: 13, italic: true, color: "5B6670" });
   s.addNotes("Left: the score during training. Blue is VCBM, one line per seed; orange is the simpler approach that gives every step equal credit. VCBM reaches the written rule within a few hundred thousand runs; the simpler approach never does. Right: each learned policy tested in the full physics simulation. Early on, some seeds hand almost everything over. By five million runs, all ten seeds, from two separate runs, sort 83 or 84 containers with the same safety. A few near-tied choices still swap, but the behaviour has settled. The claim covers the seven known substances only; how it treats an unknown substance is a first thing to test in the PhD.");
+
+  // ============================================================ 10e Shake test and learned senses
+  s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evidence" });
+  s.addText("A shake test reads through metal, and VCBM can learn the senses", { placeholder: "title" });
+  s.addImage({ path: path.join(RES, "figures/fig_slosh.png"), x: 0.6, y: 1.25, w: 12.13, h: 12.13 * 4.0 / 12.5, objectName: "Shake test by container", altText: "Outcomes by container type for the robot without the shake, the rule with the shake, VCBM with the shake, and VCBM learning the senses with 4 and 8 bands" });
+  const ss = [
+    [`${PH.full.sorted} → ${PH.full_slosh.sorted}`, `sorted of 400 with the shake; metal ${metal("full")} → ${metal("full_slosh")} of 200`],
+    [`${PH.vcbm_slosh.sorted}`, "sorted when VCBM learns when to shake"],
+    [`${PH.vcbm_raw8.sorted}`, `sorted when VCBM learns the senses from raw readings; ${PH.vcbm_raw8.liquid_in_drum} liquid in the drum`],
+  ];
+  ss.forEach(([big, lab], i) => {
+    const x = 0.6 + i * 4.1;
+    txt(s, big, { x, y: 5.2, w: 3.9, h: 0.65, fontSize: 32, bold: true, color: i === 0 ? C.accent2 : C.text2, fontFace: THEME.headFontFace });
+    txt(s, lab, { x, y: 5.85, w: 3.8, h: 0.65, fontSize: 14 });
+  });
+  const P = SL.paired;
+  txt(s, `Same 400 scenes. Unsafe: ${PH.full.unsafe} without the shake, ${PH.full_slosh.unsafe} with it (p = ${pv(P["full->full_slosh"].unsafe.p)}). The safety checks still use the physics model.`, { x: 0.6, y: 6.55, w: 12.1, h: 0.35, fontSize: 12, color: "5B6670" });
+  s.addNotes(`The fingertip cannot read through metal, so I added a second probe: lift the container, shake it sideways, hold still, and read the sway at the wrist. Liquid keeps swinging; dry contents settle. With one extra shake when unsure, the rule robot sorts ${PH.full_slosh.sorted} of 400 instead of ${PH.full.sorted}, including ${metal("full_slosh")} of 200 metal containers instead of ${metal("full")}. Unsafe scenes went from ${PH.full.unsafe} to ${PH.full_slosh.unsafe}, which is not a clear difference, and each scene takes about 2.5 seconds longer. VCBM learned when to shake and sorts ${PH.vcbm_slosh.sorted}. Then I went one step further: VCBM sees only the raw readings, cut into bands, and has to learn from the end score what they mean. It sorts ${PH.vcbm_raw8.sorted}, with no liquid in the drum. That is about one container in ten behind reading the physics model, but nobody told it what the readings mean. That matters when sensors drift or meet contents the model does not know, which is a PhD question. The safety checks still use the physics model, so they are not independent yet. All of this is simulated, with a textbook sloshing model.`);
 
   // ============================================================ 11 RQs and plan
   pres.addSection({ title: "Plan" });
@@ -387,12 +408,45 @@ async function icon(Comp, color, size = 256) {
   txt(s, "Thank you. Questions welcome.", { x: 0.7, y: 5.4, w: 6.2, h: 0.5, fontSize: 18, bold: true, color: C.accent1 });
   [[`${p1(A.check_act.unsafe.p)} → ${p1(A.check_strict.unsafe.p)}`, "unsafe, once the drum needs 95% certainty"],
     [`${p1(A.believe.unsafe.p)} → ${p1(A.full.unsafe.p)}`, "unsafe, once it checks the model, not believes it"],
-    [p1(A.full.handover.p), "handed over: what the PhD must bring down"]].forEach(([big, lab], i) => {
+    [`${p1(A.full.handover.p)} → ${p1(PH.full_slosh.handover / PH.full_slosh.n)}`, "handed over, once it also shakes; the PhD brings it down"]].forEach(([big, lab], i) => {
     const y = 1.5 + i * 1.6;
     txt(s, big, { x: 8.0, y, w: 4.8, h: 0.8, fontSize: 40, bold: true, color: C.background1, fontFace: THEME.headFontFace });
     txt(s, lab, { x: 8.0, y: y + 0.8, w: 4.8, h: 0.5, fontSize: 16, color: C.accent6 });
   });
-  s.addNotes("To close: a strict limit for the solid drum made the simulated robot safe, handing over kept dry waste out of the liquid bin, and checking the model by touch was safer than believing it. It still asks for help too often: about three containers in four. The PhD is about making it ask less without making it less safe. The code, data and full proposal are available.");
+  s.addNotes("To close: a strict limit for the solid drum made the simulated robot safe, handing over kept dry waste out of the liquid bin, and checking the model by touch was safer than believing it. It still asks for help too often: about three containers in four, or about four in ten once it can also shake the container. The PhD is about making it ask less without making it less safe. The code, data and full proposal are available.");
+
+  // ============================================================ Backup slides, for questions
+  pres.addSection({ title: "Backup" });
+  const side = (lines, x, y, w, h) => txt(s, lines.map((t, i) => ({ text: t, options: { bullet: true, breakLine: i < lines.length - 1 } })), { x, y, w, h, fontSize: 15, paraSpaceAfter: 8, valign: "top" });
+  const FIG = (f) => path.join(RES, "figures", f);
+
+  s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Backup" });
+  s.addText("Backup: all 17 robots on the same 400 scenes", { placeholder: "title" });
+  s.addImage({ path: FIG("fig_outcomes.png"), x: 0.6, y: 1.25, w: 5.35 * 1760 / 1124, h: 5.35, objectName: "All robots", altText: "Stacked bars of outcomes for all 17 robots on the same 400 simulated scenes" });
+  side([`Strict drum limit: unsafe ${p1(A.check_act.unsafe.p)} → ${p1(A.check_strict.unsafe.p)}`,
+    `Checking, not believing: unsafe ${p1(A.believe.unsafe.p)} → ${p1(A.full.unsafe.p)}`,
+    `Learned with VCBM: ${A.vcbm.success.k} sorted, rule ${A.full.success.k}`,
+    `Shake test: ${PH.full.sorted} → ${PH.full_slosh.sorted} sorted`,
+    `VCBM learns the senses: ${PH.vcbm_raw8.sorted} sorted, ${PH.vcbm_raw8.liquid_in_drum} liquid in the drum`], 9.15, 1.4, 3.6, 5.0);
+  s.addNotes("Every robot, the same 400 scenes. The top three act on the model's answer without checking it. The bottom four can shake the container and run separately on the same scenes.");
+
+  s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Backup" });
+  s.addText("Backup: where each robot succeeds and fails, by container", { placeholder: "title" });
+  s.addImage({ path: FIG("fig_by_category.png"), x: 0.6, y: 1.35, w: 12.13, h: 12.13 * 540 / 2200, objectName: "Outcomes by container", altText: "Outcomes by container type for five robots" });
+  side(["Without touch, the model's guesses put dry waste in the liquid bin and drop or crack containers.",
+    "The fingertip sorts plastic and glass; through metal it reads nothing, so the robot hands over.",
+    "Adding the model's answer makes the robot more careful, not more accurate: it sorts fewer plastic bottles."], 0.6, 4.6, 12.1, 1.9);
+  s.addNotes("100 scenes per container type. This is why the shake test was added: metal is where the fingertip robot hands over everything.");
+
+  s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Backup" });
+  s.addText("Backup: a worse fingertip than assumed", { placeholder: "title" });
+  s.addImage({ path: FIG("fig_sweep.png"), x: 0.6, y: 1.3, w: 8.6, h: 8.6 * 600 / 1040, objectName: "Worse fingertip", altText: "As fingertip imperfection grows from 0 to 4 times the assumed level, correct sorting falls from 40% to 30% and unsafe endings rise from 0% to 8%" });
+  const SW = S.sweep, sw = (k, a) => pct(SW[k][a].k / SW[k][a].n) + "%";
+  side([`Sorted: ${sw("0.0", "success")} with a perfect fingertip, ${sw("4.0", "success")} at 4 times the assumed error`,
+    `Unsafe: ${sw("1.0", "unsafe")} at the assumed error, ${sw("4.0", "unsafe")} at 4 times`,
+    "So the month-12 bench test must show the real fingertip is close to the assumed one"], 9.5, 1.5, 3.25, 4.5);
+  txt(s, `Checks the model, may hand over. Plastic and glass only, ${SW["0.0"].success.n} scenes per level.`, { x: 0.6, y: 6.55, w: 12.1, h: 0.35, fontSize: 12, color: "5B6670" });
+  s.addNotes("I made the simulated fingertip worse than the estimator assumes: more gap, gain loss, offset and noise. The robot degrades gently: it hands over a little more and sorts less, but unsafe endings start to rise beyond twice the assumed error. This is why the PhD starts with a bench test of the real sensor.");
 
   const out = path.join(__dirname, "Touch_to_Trust_PhD_Proposal.pptx");
   await pres.writeFile({ fileName: out });
