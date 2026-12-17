@@ -28,3 +28,19 @@ results/dev.csv
 
 # Claude Code project settings (kept locally)
 .claude/
+
+# Third-party paper-writing tool (installed locally, not part of this project)
+paper-orchestra-main/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Kept locally, not in the repo
+code/anatomy/
+Research Proposal /
